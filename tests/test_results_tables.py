@@ -1,4 +1,5 @@
-"""DESIGN 6.12: the README results table and EVAL's scale section quote the committed scale runs. This
+"""DESIGN 6.12: the results table in docs/RESULTS.md (moved from the README, DESIGN 6.15) and EVAL's scale
+section quote the committed scale runs. This
 test reads each committed report itself (each report is re-scored byte for byte by its own test) and
 requires every figure, rendered as the tables write it, in both documents."""
 import re
@@ -91,10 +92,10 @@ def _scale_section() -> str:
 
 
 def check_tables() -> None:
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    results = (ROOT / "docs" / "RESULTS.md").read_text(encoding="utf-8")
     section = _scale_section()
     for phrase in contamination_phrases() + refusal_phrases() + replay_phrases():
-        assert phrase in readme, ("README", phrase)
+        assert phrase in results, ("RESULTS", phrase)
         assert phrase in section, ("EVAL", phrase)
 
 
@@ -124,9 +125,9 @@ def test_an_edited_table_breaks_the_check(monkeypatch):
 
     def edited(self, *args, **kwargs):
         text = real(self, *args, **kwargs)
-        return text.replace("0 of 3,132", "0 of 3,133") if self.name == "README.md" else text
+        return text.replace("0 of 3,132", "0 of 3,133") if self.name == "RESULTS.md" else text
     monkeypatch.setattr(Path, "read_text", edited)
-    with pytest.raises(AssertionError, match="README"):
+    with pytest.raises(AssertionError, match="RESULTS"):
         check_tables()
 
 

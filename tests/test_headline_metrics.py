@@ -1,5 +1,5 @@
 """DESIGN 6.14: the four headline metrics. Each row is rendered from its source file on main and must
-appear in EVAL's "Headline metrics, 17 Nov 2026" section and in the README results table."""
+appear in EVAL's "Headline metrics, 17 Nov 2026" section and in docs/RESULTS.md (moved from the README, DESIGN 6.15)."""
 import re
 import sys
 from datetime import datetime
@@ -97,12 +97,12 @@ def _row(label: str, text: str) -> str:
 
 
 def check_headlines() -> None:
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    results = (ROOT / "docs" / "RESULTS.md").read_text(encoding="utf-8")
     section = _eval_section()
     for label, phrases in ROWS:
         for phrase in phrases():
             assert _found(phrase, _row(label, section)), ("EVAL", phrase)
-            assert _found(phrase, _row(label, readme)), ("README", phrase)
+            assert _found(phrase, _row(label, results)), ("RESULTS", phrase)
 
 
 def test_every_headline_figure_is_in_eval_and_the_readme():
@@ -123,7 +123,7 @@ def test_a_changed_source_breaks_the_check(monkeypatch):
         check_headlines()
 
 
-@pytest.mark.parametrize("name", ["README.md", "EVAL.md"])
+@pytest.mark.parametrize("name", ["RESULTS.md", "EVAL.md"])
 def test_an_edited_table_breaks_the_check(monkeypatch, name):
     real = Path.read_text
 
@@ -139,7 +139,7 @@ def test_an_edited_table_breaks_the_check(monkeypatch, name):
                                       ("11 questions x", "111 questions x"),
                                       ("x 10 asks", "x 100 asks"),
                                       ("99 of 99 repeats", "99 of 990 repeats")])
-@pytest.mark.parametrize("name", ["README.md", "EVAL.md"])
+@pytest.mark.parametrize("name", ["RESULTS.md", "EVAL.md"])
 def test_a_figure_edited_into_a_longer_number_breaks_the_check(monkeypatch, name, old, new):
     # verifier pass 1 on #208: a phrase matched as a substring let "10 of 3,132" pass for "0 of 3,132"
     real = Path.read_text
@@ -166,11 +166,11 @@ def test_a_figure_edited_in_the_headline_row_only_breaks_the_check(monkeypatch, 
 
     def edited(self, *args, **kwargs):
         text = real(self, *args, **kwargs)
-        if self.name != "README.md":
+        if self.name != "RESULTS.md":
             return text
         return "\n".join(line.replace(old, new) if line.startswith(("| Jurisdiction precision |",
                                                                      "| Deterministic yield |")) else line
                          for line in text.split("\n"))
     monkeypatch.setattr(Path, "read_text", edited)
-    with pytest.raises(AssertionError, match="README"):
+    with pytest.raises(AssertionError, match="RESULTS"):
         check_headlines()

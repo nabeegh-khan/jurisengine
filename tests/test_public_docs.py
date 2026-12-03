@@ -9,7 +9,8 @@ from test_confidential_terms import forbidden_words
 
 ROOT = Path(__file__).resolve().parents[1]
 LINKED = ["README.md", "docs/ARCHITECTURE.md", "docs/CORPUS.md", "docs/DECISIONS.md", "docs/DESIGN.md",
-          "docs/EVAL.md", "docs/REPRODUCE.md", "docs/USER_GUIDE.md", "docs/literature/DESIGN_MAP.md"]
+          "docs/EVAL.md", "docs/OVERVIEW.md", "docs/REPRODUCE.md", "docs/RESULTS.md", "docs/USER_GUIDE.md",
+          "docs/literature/DESIGN_MAP.md"]
 INTERNAL = {
     "internal task file": re.compile(r"BUILD\.md"),
     "private log": re.compile(r"private (verifier )?log", re.I),
