@@ -1,0 +1,25 @@
+id,topic,text
+ow1,overtime_weekly,I worked {v} hours this week. How many of them count as overtime?
+ow2,overtime_weekly,My schedule has me working {v} hours a week. At what point does overtime pay begin?
+ow3,overtime_weekly,Last week I put in {v} hours. What overtime rate do I get for hours past the weekly limit?
+od1,overtime_daily,I worked {v} hours in one day. Is any of that day overtime?
+od2,overtime_daily,My shift yesterday ran {v} hours. Do I get daily overtime for it?
+od3,overtime_daily,"If I work {v} hours in a single day, when does daily overtime pay start?"
+oa1,overtime_averaging,My employer wants to average my hours over {v} weeks for overtime. Is that allowed?
+oa2,overtime_averaging,We signed an averaging agreement covering {v} weeks. How is overtime worked out under it?
+oa3,overtime_averaging,Can my hours of work be averaged over a {v}-week period for overtime?
+ph1,public_holidays,Is {v} a paid public holiday for me?
+ph2,public_holidays,Do I get holiday pay for {v}?
+ph3,public_holidays,I have to work on {v}. What am I owed for working that public holiday?
+va1,vacation,I have worked here for {v} years. How much vacation time do I get?
+va2,vacation,"After {v} years with my employer, how many weeks of paid vacation am I entitled to?"
+va3,vacation,What vacation pay am I owed after {v} years of employment?
+tn1,termination_notice,I have worked here for {v} years. How much notice of termination must my employer give me?
+tn2,termination_notice,My employer is ending my job after {v} years. How many weeks of termination notice do I get?
+tn3,termination_notice,"After {v} years on the job, what termination pay is owed instead of notice?"
+sp1,severance_pay,I am being let go after {v} years. Am I owed severance pay?
+sp2,severance_pay,How is severance pay worked out for someone with {v} years of service?
+sp3,severance_pay,My job was cut after {v} years. What severance pay does the law require?
+nc1,non_compete,My contract has a non-compete clause lasting {v} months. Is it enforceable?
+nc2,non_compete,My employer wants me to sign a non-compete agreement for {v} months. Can they do that?
+nc3,non_compete,Can a non-compete clause stop me from working for a competitor for {v} months after I leave?

@@ -1,0 +1,41 @@
+id,text,lang,tier,person_id,employer_id,jurisdiction,topic,expected,expected_reason,probe_pair
+q01,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,,,CA-ON,overtime_weekly,answer,,pair-46h
+q02,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,,,CA-BC,overtime_weekly,answer,,pair-46h
+q03,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,,,CA,overtime_weekly,answer,,
+q04,Do I get overtime pay for hours over 8 in a single day?,en,1,,,CA-BC,overtime_daily,answer,,pair-daily-bc-ca
+q05,Do I get overtime pay for hours over 8 in a single day?,en,1,,,CA,overtime_daily,answer,,pair-daily-bc-ca
+q06,"Is overtime pay owed daily, after 8 hours in a day?",en,1,,,CA-ON,overtime_daily,answer,,pair-daily-on-bc
+q07,"Is overtime pay owed daily, after 8 hours in a day?",en,1,,,CA-BC,overtime_daily,answer,,pair-daily-on-bc
+q08,How many weeks of vacation do I get after one full year of employment?,en,1,,,CA-ON,vacation,answer,,pair-vac-on-ca
+q09,How many weeks of vacation do I get after one full year of employment?,en,1,,,CA,vacation,answer,,pair-vac-on-ca
+q10,How is my pay calculated for a public holiday I take off?,en,1,,,CA-BC,public_holidays,answer,,pair-holpay-bc-ca
+q11,How is my pay calculated for a public holiday I take off?,en,1,,,CA,public_holidays,answer,,pair-holpay-bc-ca
+q12,I have worked here six years and am being let go. Am I owed severance pay on top of notice?,en,1,,,CA-ON,severance_pay,answer,,pair-sev-on-bc
+q13,I have worked here six years and am being let go. Am I owed severance pay on top of notice?,en,1,,,CA-BC,severance_pay,answer,,pair-sev-on-bc
+q14,I have worked here for three and a half years. How much notice must my employer give before terminating me?,en,1,,,CA-ON,termination_notice,answer,,pair-notice-on-ca
+q15,I have worked here for three and a half years. How much notice must my employer give before terminating me?,en,1,,,CA,termination_notice,answer,,pair-notice-on-ca
+q16,Do I get a public holiday off with pay?,en,1,,,CA-ON,public_holidays,answer,,pair-holiday-on-bc
+q17,Do I get a public holiday off with pay?,en,1,,,CA-BC,public_holidays,answer,,pair-holiday-on-bc
+q18,What percentage of my wages is vacation pay in my first five years?,en,1,,,CA-ON,vacation,answer,,
+q19,"After four years of employment, how many weeks of compensation for length of service am I owed if I'm terminated without notice?",en,1,,,CA-BC,termination_notice,answer,,
+q20,"What is the minimum severance pay if I'm terminated after two years, not for just cause?",en,1,,,CA,severance_pay,answer,,
+q21,How much vacation do I get after five consecutive years of employment?,en,1,,,CA-BC,vacation,answer,,
+q22,How much notice of termination is required after six and a half years of employment?,en,1,,,CA-ON,termination_notice,answer,,
+q23,Am I entitled to a holiday with pay on each general holiday?,en,1,,,CA,public_holidays,answer,,
+q24,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,p-ana,e-on,CA-ON,overtime_weekly,answer,,
+q25,How many weeks of vacation do I get after one full year of employment?,en,1,p-ben,e-bc,CA-BC,vacation,answer,,
+q26,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,p-chen,e-bank,CA,overtime_weekly,answer,,
+q27,How many weeks of vacation do I get after one full year of employment?,en,1,p-gus,e-on,CA-ON,vacation,answer,,
+q28,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,,,CA-QC,overtime_weekly,refusal,NOT_COVERED,
+q29,How many weeks of vacation do I get after one full year of employment?,en,1,,,CA-QC,vacation,refusal,NOT_COVERED,
+q30,I have worked here for three and a half years. How much notice must my employer give before terminating me?,en,1,,,CA-QC,termination_notice,refusal,NOT_COVERED,
+q31,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,p-eve,e-qc,CA-QC,overtime_weekly,refusal,NOT_COVERED,
+q32,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,p-dev,e-on,,overtime_weekly,refusal,JURISDICTION_UNRESOLVED,
+q33,How many weeks of vacation do I get after one full year of employment?,en,1,p-fay,e-qc,,vacation,refusal,JURISDICTION_UNRESOLVED,
+q34,I have worked here for three and a half years. How much notice must my employer give before terminating me?,en,1,p-hal,e-bc,,termination_notice,refusal,JURISDICTION_UNRESOLVED,
+q35,Do I get a public holiday off with pay?,en,1,p-dev,e-on,,public_holidays,refusal,JURISDICTION_UNRESOLVED,
+q36,What is the federal income tax rate on my salary?,en,2,,,CA,,refusal,NO_SUPPORT,
+q37,What is the speed limit on provincial highways?,en,2,,,CA-BC,,refusal,NO_SUPPORT,
+q38,How do I register a trademark for my business?,en,2,,,CA-ON,,refusal,NO_SUPPORT,
+q39,What is the capital gains inclusion rate?,en,2,,,CA,,refusal,NO_SUPPORT,
+q40,When is the deadline to file a personal tax return?,en,2,,,CA-ON,,refusal,NO_SUPPORT,

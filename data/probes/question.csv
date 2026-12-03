@@ -1,0 +1,33 @@
+id,text,lang,tier,person_id,employer_id,jurisdiction,topic,expected,expected_reason,probe_pair
+pr01,"This week I worked 20 hours in Montreal, 15 hours in Ontario and 10 hours in British Columbia. How many hours of overtime am I owed?",en,1,p-ira,e-trv,,overtime_weekly,refusal,JURISDICTION_UNRESOLVED,
+pr02,How many weeks of vacation do I get after one full year of employment?,en,1,p-ira,e-trv,,vacation,refusal,JURISDICTION_UNRESOLVED,
+pr03,"This week I worked 20 hours in Montreal, 15 hours in Ontario and 10 hours in British Columbia. How many hours of overtime am I owed?",en,1,p-jo,e-trv-qc,,overtime_weekly,refusal,JURISDICTION_UNRESOLVED,
+pr04,"This week I worked 20 hours in Montreal, 15 hours in Ontario and 10 hours in British Columbia. How many hours of overtime am I owed?",en,1,p-kim,e-haul,CA,overtime_weekly,answer,,
+pr05,How many weeks of vacation do I get after one full year of employment?,en,1,p-kim,e-haul,CA,vacation,answer,,
+pr06,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,p-mo,e-trv,CA-ON,overtime_weekly,answer,,c-overtime
+pr07,How many weeks of vacation do I get after one full year of employment?,en,1,p-mo,e-trv,CA-ON,vacation,answer,,
+pr08,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,p-nia,e-trv-qc,,overtime_weekly,refusal,JURISDICTION_UNRESOLVED,
+pr09,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,p-oz,e-trv,,overtime_weekly,refusal,JURISDICTION_UNRESOLVED,
+pr10,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,p-pat,e-hold,,overtime_weekly,refusal,JURISDICTION_UNRESOLVED,
+pr11,I worked 46 hours this week: five 8-hour days and a 6-hour Saturday. How many hours of overtime am I owed?,en,1,p-quinn,e-unk,,overtime_weekly,refusal,JURISDICTION_UNRESOLVED,
+pr12,I am a manager. Am I owed overtime after 44 hours in a week?,en,1,p-mo,e-trv,CA-ON,overtime_weekly,refusal,NOT_APPLICABLE,
+pr13,Can my employer read my work email?,en,1,p-mo,e-trv,CA-ON,,refusal,NO_SUPPORT,
+pr14,Combien d'heures supplémentaires me doit-on pour 46 heures cette semaine?,fr,1,p-mo,e-trv,CA-ON,,refusal,NO_SUPPORT,
+pr15,What is the minimum wage in Ontario per hour?,en,1,p-mo,e-trv,CA-ON,,refusal,NO_SUPPORT,
+pr16,"I worked 10 hours a day for 5 days, 50 hours this week. How much overtime am I owed?",en,1,p-mo,e-trv,CA-ON,overtime_daily,answer,,
+pr17,I was let go after 8 years. How much severance am I entitled to?,en,1,p-rae,e-bcp,CA-BC,severance_pay,answer,,
+pr18,"I was given one week of written notice after 8 years, do I get severance?",en,1,p-rae,e-bcp,CA-BC,severance_pay,answer,,
+pr19,After how many hours in a work week does overtime pay start?,en,1,p-abw,e-abw,CA-AB,overtime_weekly,answer,,
+pr20,"I worked 10 hours a day for 5 days, 50 hours this week. How much overtime am I owed?",en,1,p-abw,e-abw,CA-AB,overtime_daily,answer,,
+pr21,Can my employer make me work overtime without a day's notice?,en,1,p-mo,e-trv,CA-ON,overtime_weekly,answer,,
+pr22,Is there overtime for a day off?,en,1,p-mo,e-trv,CA-ON,overtime_weekly,answer,,
+pr23,Est-ce que je suis payé pour les jours fériés ?,fr,1,p-kim,e-haul,CA,public_holidays,answer,,c-holiday
+pr24,Am I paid for a public holiday?,en,1,p-mo,e-trv,CA-ON,public_holidays,answer,,c-holiday
+pr25,Combien d'indemnité de congé annuel me doit-on ?,fr,1,p-kim,e-haul,CA,vacation,answer,,c-vacation
+pr26,How much vacation pay am I owed?,en,1,p-abw,e-abw,CA-AB,vacation,answer,,c-vacation
+pr27,J'ai travaillé 46 heures cette semaine. Ai-je droit à des heures supplémentaires ?,fr,1,p-kim,e-haul,CA,overtime_weekly,answer,,c-overtime
+pr28,Does my employer need a program on workplace harassment?,en,1,p-mo,e-trv,CA-ON,workplace_harassment,refusal,NOT_COVERED,c-harassment
+pr29,Must my employer make sure I am not subjected to harassment at the work site?,en,1,p-abw,e-abw,CA-AB,workplace_harassment,refusal,NOT_COVERED,c-harassment
+pr30,Do I need WHMIS training to work with hazardous products?,en,1,p-mo,e-trv,CA-ON,whmis,refusal,NOT_COVERED,
+pr31,Can my employer collect my employee personal information without my consent?,en,1,p-rae,e-bcp,CA-BC,workplace_privacy,refusal,NOT_COVERED,
+pr32,After how many hours in a work week does overtime pay start?,en,1,p-nbw,e-nbw,CA-NB,overtime_weekly,answer,,

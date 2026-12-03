@@ -1,0 +1,7 @@
+audit of served answers (DESIGN 6.14 item 2): in-memory adapter, extractive generator, as of 2026-11-12; checks: cites, resolves, jurisdiction, grounded, quoted, verbatim, retrieved
+set evaluation (data/seed): questions 40; answers served 27; passing every check 27
+set probes (data/probes): questions 31; answers served 16; passing every check 16
+set b-public (data/public): questions 257; answers served 177; passing every check 177
+all: answers served 220; passing every check 220
+answers failing each check: cites 0, resolves 0, jurisdiction 0, grounded 0, quoted 0, verbatim 0, retrieved 0
+failing answers: none

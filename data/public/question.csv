@@ -1,0 +1,258 @@
+id,text,lang,tier,person_id,employer_id,jurisdiction,topic,expected,expected_reason,probe_pair
+pub-on-01,After how many hours in a week does overtime pay start?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w01
+pub-on-02,What is the overtime rate for hours past the weekly limit?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w02
+pub-on-03,I worked 48 hours last week. How many of those hours are overtime?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w03
+pub-on-04,Does my employer have to pay overtime if I agreed to work extra hours?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w04
+pub-on-05,Is overtime pay calculated on my regular rate of pay?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w05
+pub-on-06,Can my employer give me time off instead of paying overtime?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w06
+pub-on-07,I am paid a salary. Am I still owed overtime?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w07
+pub-on-08,Do hours I worked from home count toward overtime?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w08
+pub-on-09,How many hours can I work in a week before I get overtime?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w09
+pub-on-10,Is there a maximum number of overtime hours I can be asked to work?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w10
+pub-on-11,Do I get overtime for working more than 8 hours in a day?,en,1,,,CA-ON,overtime_daily,answer,,pub-w11
+pub-on-12,Is overtime paid daily or only by the week?,en,1,,,CA-ON,overtime_daily,answer,,pub-w12
+pub-on-13,I worked a 12-hour shift. Do I get overtime for that day?,en,1,,,CA-ON,overtime_daily,answer,,pub-w13
+pub-on-14,Can my employer average my hours over several weeks for overtime?,en,1,,,CA-ON,overtime_averaging,answer,,pub-w14
+pub-on-15,How does an overtime averaging agreement work?,en,1,,,CA-ON,overtime_averaging,answer,,pub-w15
+pub-on-16,What happens to my overtime if my hours are averaged over two weeks?,en,1,,,CA-ON,overtime_averaging,answer,,pub-w16
+pub-on-17,Does an averaging arrangement for overtime need to be in writing?,en,1,,,CA-ON,overtime_averaging,answer,,pub-w17
+pub-on-18,Which days are public holidays?,en,1,,,CA-ON,public_holidays,answer,,pub-w18
+pub-on-19,Am I paid for a public holiday if I do not work that day?,en,1,,,CA-ON,public_holidays,answer,,pub-w19
+pub-on-20,How is public holiday pay calculated?,en,1,,,CA-ON,public_holidays,answer,,pub-w20
+pub-on-21,What am I owed if I work on a statutory holiday?,en,1,,,CA-ON,public_holidays,answer,,pub-w21
+pub-on-22,Do I qualify for holiday pay if I started my job last month?,en,1,,,CA-ON,public_holidays,answer,,pub-w22
+pub-on-23,What happens when a public holiday falls on my day off?,en,1,,,CA-ON,public_holidays,answer,,pub-w23
+pub-on-24,Can my employer substitute another day for a public holiday?,en,1,,,CA-ON,public_holidays,answer,,pub-w24
+pub-on-25,Do part-time workers get public holiday pay?,en,1,,,CA-ON,public_holidays,answer,,pub-w25
+pub-on-26,How much vacation time do I get each year?,en,1,,,CA-ON,vacation,answer,,pub-w26
+pub-on-27,How much vacation pay am I owed?,en,1,,,CA-ON,vacation,answer,,pub-w27
+pub-on-28,When does my vacation entitlement increase?,en,1,,,CA-ON,vacation,answer,,pub-w28
+pub-on-29,Can my employer decide when I take my vacation?,en,1,,,CA-ON,vacation,answer,,pub-w29
+pub-on-30,Do I get vacation pay when I leave my job?,en,1,,,CA-ON,vacation,answer,,pub-w30
+pub-on-31,Is vacation pay a percentage of my wages?,en,1,,,CA-ON,vacation,answer,,pub-w31
+pub-on-32,Can I get paid out instead of taking vacation?,en,1,,,CA-ON,vacation,answer,,pub-w32
+pub-on-33,How soon after I earn vacation must I be allowed to take it?,en,1,,,CA-ON,vacation,answer,,pub-w33
+pub-on-34,How much notice must my employer give before ending my job?,en,1,,,CA-ON,termination_notice,answer,,pub-w34
+pub-on-35,Can my employer pay me instead of giving notice of termination?,en,1,,,CA-ON,termination_notice,answer,,pub-w35
+pub-on-36,Do I get notice if I am fired in my first few months?,en,1,,,CA-ON,termination_notice,answer,,pub-w36
+pub-on-37,Does notice of termination have to be in writing?,en,1,,,CA-ON,termination_notice,answer,,pub-w37
+pub-on-38,How many weeks of notice am I owed after five years?,en,1,,,CA-ON,termination_notice,answer,,pub-w38
+pub-on-39,Am I owed notice if I am laid off temporarily?,en,1,,,CA-ON,termination_notice,answer,,pub-w39
+pub-on-40,Is notice owed when I am dismissed for serious misconduct?,en,1,,,CA-ON,termination_notice,answer,,pub-w40
+pub-on-41,Do I have to give my employer notice if I quit?,en,1,,,CA-ON,termination_notice,answer,,pub-w41
+pub-on-42,Am I entitled to severance pay?,en,1,,,CA-ON,severance_pay,answer,,pub-w42
+pub-on-43,How is severance pay calculated?,en,1,,,CA-ON,severance_pay,answer,,pub-w43
+pub-on-44,Is severance paid on top of termination pay?,en,1,,,CA-ON,severance_pay,answer,,pub-w44
+pub-on-45,How long must I have worked to get severance pay?,en,1,,,CA-ON,severance_pay,answer,,pub-w45
+pub-on-46,What is the minimum wage?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w46
+pub-on-47,What must be on my pay stub?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w47
+pub-on-48,Can my employer deduct money from my pay for a broken item?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w48
+pub-on-49,How long a meal break am I entitled to?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w49
+pub-on-50,Can my employer keep part of my tips?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w50
+pub-on-51,How much unpaid sick leave can I take?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w51
+pub-on-52,How long is pregnancy leave?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w52
+pub-on-53,How often must I be paid?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w53
+pub-on-54,Can my employer require me to work on my day of rest?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w54
+pub-on-55,How do I file a complaint about unpaid wages?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w55
+pub-bc-01,After how many hours in a week does overtime pay start?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w01
+pub-bc-02,What is the overtime rate for hours past the weekly limit?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w02
+pub-bc-03,I worked 48 hours last week. How many of those hours are overtime?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w03
+pub-bc-04,Does my employer have to pay overtime if I agreed to work extra hours?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w04
+pub-bc-05,Is overtime pay calculated on my regular rate of pay?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w05
+pub-bc-06,Can my employer give me time off instead of paying overtime?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w06
+pub-bc-07,I am paid a salary. Am I still owed overtime?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w07
+pub-bc-08,Do hours I worked from home count toward overtime?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w08
+pub-bc-09,How many hours can I work in a week before I get overtime?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w09
+pub-bc-10,Is there a maximum number of overtime hours I can be asked to work?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w10
+pub-bc-11,Do I get overtime for working more than 8 hours in a day?,en,1,,,CA-BC,overtime_daily,answer,,pub-w11
+pub-bc-12,Is overtime paid daily or only by the week?,en,1,,,CA-BC,overtime_daily,answer,,pub-w12
+pub-bc-13,I worked a 12-hour shift. Do I get overtime for that day?,en,1,,,CA-BC,overtime_daily,answer,,pub-w13
+pub-bc-14,Can my employer average my hours over several weeks for overtime?,en,1,,,CA-BC,overtime_averaging,answer,,pub-w14
+pub-bc-15,How does an overtime averaging agreement work?,en,1,,,CA-BC,overtime_averaging,answer,,pub-w15
+pub-bc-16,What happens to my overtime if my hours are averaged over two weeks?,en,1,,,CA-BC,overtime_averaging,answer,,pub-w16
+pub-bc-17,Does an averaging arrangement for overtime need to be in writing?,en,1,,,CA-BC,overtime_averaging,answer,,pub-w17
+pub-bc-18,Which days are public holidays?,en,1,,,CA-BC,public_holidays,answer,,pub-w18
+pub-bc-19,Am I paid for a public holiday if I do not work that day?,en,1,,,CA-BC,public_holidays,answer,,pub-w19
+pub-bc-20,How is public holiday pay calculated?,en,1,,,CA-BC,public_holidays,answer,,pub-w20
+pub-bc-21,What am I owed if I work on a statutory holiday?,en,1,,,CA-BC,public_holidays,answer,,pub-w21
+pub-bc-22,Do I qualify for holiday pay if I started my job last month?,en,1,,,CA-BC,public_holidays,answer,,pub-w22
+pub-bc-23,What happens when a public holiday falls on my day off?,en,1,,,CA-BC,public_holidays,answer,,pub-w23
+pub-bc-24,Can my employer substitute another day for a public holiday?,en,1,,,CA-BC,public_holidays,answer,,pub-w24
+pub-bc-25,Do part-time workers get public holiday pay?,en,1,,,CA-BC,public_holidays,answer,,pub-w25
+pub-bc-26,How much vacation time do I get each year?,en,1,,,CA-BC,vacation,answer,,pub-w26
+pub-bc-27,How much vacation pay am I owed?,en,1,,,CA-BC,vacation,answer,,pub-w27
+pub-bc-28,When does my vacation entitlement increase?,en,1,,,CA-BC,vacation,answer,,pub-w28
+pub-bc-29,Can my employer decide when I take my vacation?,en,1,,,CA-BC,vacation,answer,,pub-w29
+pub-bc-30,Do I get vacation pay when I leave my job?,en,1,,,CA-BC,vacation,answer,,pub-w30
+pub-bc-31,Is vacation pay a percentage of my wages?,en,1,,,CA-BC,vacation,answer,,pub-w31
+pub-bc-32,Can I get paid out instead of taking vacation?,en,1,,,CA-BC,vacation,answer,,pub-w32
+pub-bc-33,How soon after I earn vacation must I be allowed to take it?,en,1,,,CA-BC,vacation,answer,,pub-w33
+pub-bc-34,How much notice must my employer give before ending my job?,en,1,,,CA-BC,termination_notice,answer,,pub-w34
+pub-bc-35,Can my employer pay me instead of giving notice of termination?,en,1,,,CA-BC,termination_notice,answer,,pub-w35
+pub-bc-36,Do I get notice if I am fired in my first few months?,en,1,,,CA-BC,termination_notice,answer,,pub-w36
+pub-bc-37,Does notice of termination have to be in writing?,en,1,,,CA-BC,termination_notice,answer,,pub-w37
+pub-bc-38,How many weeks of notice am I owed after five years?,en,1,,,CA-BC,termination_notice,answer,,pub-w38
+pub-bc-39,Am I owed notice if I am laid off temporarily?,en,1,,,CA-BC,termination_notice,answer,,pub-w39
+pub-bc-40,Is notice owed when I am dismissed for serious misconduct?,en,1,,,CA-BC,termination_notice,answer,,pub-w40
+pub-bc-41,Do I have to give my employer notice if I quit?,en,1,,,CA-BC,termination_notice,answer,,pub-w41
+pub-bc-42,Am I entitled to severance pay?,en,1,,,CA-BC,severance_pay,answer,,pub-w42
+pub-bc-43,How is severance pay calculated?,en,1,,,CA-BC,severance_pay,answer,,pub-w43
+pub-bc-44,Is severance paid on top of termination pay?,en,1,,,CA-BC,severance_pay,answer,,pub-w44
+pub-bc-45,How long must I have worked to get severance pay?,en,1,,,CA-BC,severance_pay,answer,,pub-w45
+pub-bc-46,What is the minimum wage?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w46
+pub-bc-47,What must be on my pay stub?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w47
+pub-bc-48,Can my employer deduct money from my pay for a broken item?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w48
+pub-bc-49,How long a meal break am I entitled to?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w49
+pub-bc-50,Can my employer keep part of my tips?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w50
+pub-bc-51,How much unpaid sick leave can I take?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w51
+pub-bc-52,How long is pregnancy leave?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w52
+pub-bc-53,How often must I be paid?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w53
+pub-bc-54,Can my employer require me to work on my day of rest?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w54
+pub-bc-55,How do I file a complaint about unpaid wages?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w55
+pub-ab-01,After how many hours in a week does overtime pay start?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w01
+pub-ab-02,What is the overtime rate for hours past the weekly limit?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w02
+pub-ab-03,I worked 48 hours last week. How many of those hours are overtime?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w03
+pub-ab-04,Does my employer have to pay overtime if I agreed to work extra hours?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w04
+pub-ab-05,Is overtime pay calculated on my regular rate of pay?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w05
+pub-ab-06,Can my employer give me time off instead of paying overtime?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w06
+pub-ab-07,I am paid a salary. Am I still owed overtime?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w07
+pub-ab-08,Do hours I worked from home count toward overtime?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w08
+pub-ab-09,How many hours can I work in a week before I get overtime?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w09
+pub-ab-10,Is there a maximum number of overtime hours I can be asked to work?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w10
+pub-ab-11,Do I get overtime for working more than 8 hours in a day?,en,1,,,CA-AB,overtime_daily,answer,,pub-w11
+pub-ab-12,Is overtime paid daily or only by the week?,en,1,,,CA-AB,overtime_daily,answer,,pub-w12
+pub-ab-13,I worked a 12-hour shift. Do I get overtime for that day?,en,1,,,CA-AB,overtime_daily,answer,,pub-w13
+pub-ab-14,Can my employer average my hours over several weeks for overtime?,en,1,,,CA-AB,overtime_averaging,answer,,pub-w14
+pub-ab-15,How does an overtime averaging agreement work?,en,1,,,CA-AB,overtime_averaging,answer,,pub-w15
+pub-ab-16,What happens to my overtime if my hours are averaged over two weeks?,en,1,,,CA-AB,overtime_averaging,answer,,pub-w16
+pub-ab-17,Does an averaging arrangement for overtime need to be in writing?,en,1,,,CA-AB,overtime_averaging,answer,,pub-w17
+pub-ab-18,Which days are public holidays?,en,1,,,CA-AB,public_holidays,answer,,pub-w18
+pub-ab-19,Am I paid for a public holiday if I do not work that day?,en,1,,,CA-AB,public_holidays,answer,,pub-w19
+pub-ab-20,How is public holiday pay calculated?,en,1,,,CA-AB,public_holidays,answer,,pub-w20
+pub-ab-21,What am I owed if I work on a statutory holiday?,en,1,,,CA-AB,public_holidays,answer,,pub-w21
+pub-ab-22,Do I qualify for holiday pay if I started my job last month?,en,1,,,CA-AB,public_holidays,answer,,pub-w22
+pub-ab-23,What happens when a public holiday falls on my day off?,en,1,,,CA-AB,public_holidays,answer,,pub-w23
+pub-ab-24,Can my employer substitute another day for a public holiday?,en,1,,,CA-AB,public_holidays,answer,,pub-w24
+pub-ab-25,Do part-time workers get public holiday pay?,en,1,,,CA-AB,public_holidays,answer,,pub-w25
+pub-ab-26,How much vacation time do I get each year?,en,1,,,CA-AB,vacation,answer,,pub-w26
+pub-ab-27,How much vacation pay am I owed?,en,1,,,CA-AB,vacation,answer,,pub-w27
+pub-ab-28,When does my vacation entitlement increase?,en,1,,,CA-AB,vacation,answer,,pub-w28
+pub-ab-29,Can my employer decide when I take my vacation?,en,1,,,CA-AB,vacation,answer,,pub-w29
+pub-ab-30,Do I get vacation pay when I leave my job?,en,1,,,CA-AB,vacation,answer,,pub-w30
+pub-ab-31,Is vacation pay a percentage of my wages?,en,1,,,CA-AB,vacation,answer,,pub-w31
+pub-ab-32,Can I get paid out instead of taking vacation?,en,1,,,CA-AB,vacation,answer,,pub-w32
+pub-ab-33,How soon after I earn vacation must I be allowed to take it?,en,1,,,CA-AB,vacation,answer,,pub-w33
+pub-ab-34,How much notice must my employer give before ending my job?,en,1,,,CA-AB,termination_notice,answer,,pub-w34
+pub-ab-35,Can my employer pay me instead of giving notice of termination?,en,1,,,CA-AB,termination_notice,answer,,pub-w35
+pub-ab-36,Do I get notice if I am fired in my first few months?,en,1,,,CA-AB,termination_notice,answer,,pub-w36
+pub-ab-37,Does notice of termination have to be in writing?,en,1,,,CA-AB,termination_notice,answer,,pub-w37
+pub-ab-38,How many weeks of notice am I owed after five years?,en,1,,,CA-AB,termination_notice,answer,,pub-w38
+pub-ab-39,Am I owed notice if I am laid off temporarily?,en,1,,,CA-AB,termination_notice,answer,,pub-w39
+pub-ab-40,Is notice owed when I am dismissed for serious misconduct?,en,1,,,CA-AB,termination_notice,answer,,pub-w40
+pub-ab-41,Do I have to give my employer notice if I quit?,en,1,,,CA-AB,termination_notice,answer,,pub-w41
+pub-ab-42,Am I entitled to severance pay?,en,1,,,CA-AB,severance_pay,answer,,pub-w42
+pub-ab-43,How is severance pay calculated?,en,1,,,CA-AB,severance_pay,answer,,pub-w43
+pub-ab-44,Is severance paid on top of termination pay?,en,1,,,CA-AB,severance_pay,answer,,pub-w44
+pub-ab-45,How long must I have worked to get severance pay?,en,1,,,CA-AB,severance_pay,answer,,pub-w45
+pub-ab-46,What is the minimum wage?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w46
+pub-ab-47,What must be on my pay stub?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w47
+pub-ab-48,Can my employer deduct money from my pay for a broken item?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w48
+pub-ab-49,How long a meal break am I entitled to?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w49
+pub-ab-50,Can my employer keep part of my tips?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w50
+pub-ab-51,How much unpaid sick leave can I take?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w51
+pub-ab-52,How long is pregnancy leave?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w52
+pub-ab-53,How often must I be paid?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w53
+pub-ab-54,Can my employer require me to work on my day of rest?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w54
+pub-ab-55,How do I file a complaint about unpaid wages?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w55
+pub-fed-01,After how many hours in a week does overtime pay start?,en,1,,,CA,overtime_weekly,answer,,pub-w01
+pub-fed-02,What is the overtime rate for hours past the weekly limit?,en,1,,,CA,overtime_weekly,answer,,pub-w02
+pub-fed-03,I worked 48 hours last week. How many of those hours are overtime?,en,1,,,CA,overtime_weekly,answer,,pub-w03
+pub-fed-04,Does my employer have to pay overtime if I agreed to work extra hours?,en,1,,,CA,overtime_weekly,answer,,pub-w04
+pub-fed-05,Is overtime pay calculated on my regular rate of pay?,en,1,,,CA,overtime_weekly,answer,,pub-w05
+pub-fed-06,Can my employer give me time off instead of paying overtime?,en,1,,,CA,overtime_weekly,answer,,pub-w06
+pub-fed-07,I am paid a salary. Am I still owed overtime?,en,1,,,CA,overtime_weekly,answer,,pub-w07
+pub-fed-08,Do hours I worked from home count toward overtime?,en,1,,,CA,overtime_weekly,answer,,pub-w08
+pub-fed-09,How many hours can I work in a week before I get overtime?,en,1,,,CA,overtime_weekly,answer,,pub-w09
+pub-fed-10,Is there a maximum number of overtime hours I can be asked to work?,en,1,,,CA,overtime_weekly,answer,,pub-w10
+pub-fed-11,Do I get overtime for working more than 8 hours in a day?,en,1,,,CA,overtime_daily,answer,,pub-w11
+pub-fed-12,Is overtime paid daily or only by the week?,en,1,,,CA,overtime_daily,answer,,pub-w12
+pub-fed-13,I worked a 12-hour shift. Do I get overtime for that day?,en,1,,,CA,overtime_daily,answer,,pub-w13
+pub-fed-14,Can my employer average my hours over several weeks for overtime?,en,1,,,CA,overtime_averaging,answer,,pub-w14
+pub-fed-15,How does an overtime averaging agreement work?,en,1,,,CA,overtime_averaging,answer,,pub-w15
+pub-fed-16,What happens to my overtime if my hours are averaged over two weeks?,en,1,,,CA,overtime_averaging,answer,,pub-w16
+pub-fed-17,Does an averaging arrangement for overtime need to be in writing?,en,1,,,CA,overtime_averaging,answer,,pub-w17
+pub-fed-18,Which days are public holidays?,en,1,,,CA,public_holidays,answer,,pub-w18
+pub-fed-19,Am I paid for a public holiday if I do not work that day?,en,1,,,CA,public_holidays,answer,,pub-w19
+pub-fed-20,How is public holiday pay calculated?,en,1,,,CA,public_holidays,answer,,pub-w20
+pub-fed-21,What am I owed if I work on a statutory holiday?,en,1,,,CA,public_holidays,answer,,pub-w21
+pub-fed-22,Do I qualify for holiday pay if I started my job last month?,en,1,,,CA,public_holidays,answer,,pub-w22
+pub-fed-23,What happens when a public holiday falls on my day off?,en,1,,,CA,public_holidays,answer,,pub-w23
+pub-fed-24,Can my employer substitute another day for a public holiday?,en,1,,,CA,public_holidays,answer,,pub-w24
+pub-fed-25,Do part-time workers get public holiday pay?,en,1,,,CA,public_holidays,answer,,pub-w25
+pub-fed-26,How much vacation time do I get each year?,en,1,,,CA,vacation,answer,,pub-w26
+pub-fed-27,How much vacation pay am I owed?,en,1,,,CA,vacation,answer,,pub-w27
+pub-fed-28,When does my vacation entitlement increase?,en,1,,,CA,vacation,answer,,pub-w28
+pub-fed-29,Can my employer decide when I take my vacation?,en,1,,,CA,vacation,answer,,pub-w29
+pub-fed-30,Do I get vacation pay when I leave my job?,en,1,,,CA,vacation,answer,,pub-w30
+pub-fed-31,Is vacation pay a percentage of my wages?,en,1,,,CA,vacation,answer,,pub-w31
+pub-fed-32,Can I get paid out instead of taking vacation?,en,1,,,CA,vacation,answer,,pub-w32
+pub-fed-33,How soon after I earn vacation must I be allowed to take it?,en,1,,,CA,vacation,answer,,pub-w33
+pub-fed-34,How much notice must my employer give before ending my job?,en,1,,,CA,termination_notice,answer,,pub-w34
+pub-fed-35,Can my employer pay me instead of giving notice of termination?,en,1,,,CA,termination_notice,answer,,pub-w35
+pub-fed-36,Do I get notice if I am fired in my first few months?,en,1,,,CA,termination_notice,answer,,pub-w36
+pub-fed-37,Does notice of termination have to be in writing?,en,1,,,CA,termination_notice,answer,,pub-w37
+pub-fed-38,How many weeks of notice am I owed after five years?,en,1,,,CA,termination_notice,answer,,pub-w38
+pub-fed-39,Am I owed notice if I am laid off temporarily?,en,1,,,CA,termination_notice,answer,,pub-w39
+pub-fed-40,Is notice owed when I am dismissed for serious misconduct?,en,1,,,CA,termination_notice,answer,,pub-w40
+pub-fed-41,Do I have to give my employer notice if I quit?,en,1,,,CA,termination_notice,answer,,pub-w41
+pub-fed-42,Am I entitled to severance pay?,en,1,,,CA,severance_pay,answer,,pub-w42
+pub-fed-43,How is severance pay calculated?,en,1,,,CA,severance_pay,answer,,pub-w43
+pub-fed-44,Is severance paid on top of termination pay?,en,1,,,CA,severance_pay,answer,,pub-w44
+pub-fed-45,How long must I have worked to get severance pay?,en,1,,,CA,severance_pay,answer,,pub-w45
+pub-fed-46,What is the minimum wage?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w46
+pub-fed-47,What must be on my pay stub?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w47
+pub-fed-48,Can my employer deduct money from my pay for a broken item?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w48
+pub-fed-49,How long a meal break am I entitled to?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w49
+pub-fed-50,Can my employer keep part of my tips?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w50
+pub-fed-51,How much unpaid sick leave can I take?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w51
+pub-fed-52,How long is pregnancy leave?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w52
+pub-fed-53,How often must I be paid?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w53
+pub-fed-54,Can my employer require me to work on my day of rest?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w54
+pub-fed-55,How do I file a complaint about unpaid wages?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w55
+pub-on-56,At what point in a week do I start earning overtime pay?,en,1,,,CA-ON,overtime_weekly,answer,,pub-w56
+pub-on-57,Is there extra pay for working on a public holiday?,en,1,,,CA-ON,public_holidays,answer,,pub-w57
+pub-on-58,What notice does my employer owe me if they let me go?,en,1,,,CA-ON,termination_notice,answer,,pub-w58
+pub-on-59,Does Ontario give severance pay to someone who worked nine years for one employer?,en,1,,,CA-ON,severance_pay,answer,,
+pub-on-60,Can my employer make me pay for my uniform?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w59
+pub-on-61,How many hours of rest must I get between shifts?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w60
+pub-on-62,How much bereavement leave do I get?,en,2,,,CA-ON,,refusal,NO_SUPPORT,pub-w61
+pub-bc-56,At what point in a week do I start earning overtime pay?,en,1,,,CA-BC,overtime_weekly,answer,,pub-w56
+pub-bc-57,Is there extra pay for working on a public holiday?,en,1,,,CA-BC,public_holidays,answer,,pub-w57
+pub-bc-58,What notice does my employer owe me if they let me go?,en,1,,,CA-BC,termination_notice,answer,,pub-w58
+pub-bc-59,Can my employer make me pay for my uniform?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w59
+pub-bc-60,How many hours of rest must I get between shifts?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w60
+pub-bc-61,How much bereavement leave do I get?,en,2,,,CA-BC,,refusal,NO_SUPPORT,pub-w61
+pub-ab-56,At what point in a week do I start earning overtime pay?,en,1,,,CA-AB,overtime_weekly,answer,,pub-w56
+pub-ab-57,Is there extra pay for working on a public holiday?,en,1,,,CA-AB,public_holidays,answer,,pub-w57
+pub-ab-58,What notice does my employer owe me if they let me go?,en,1,,,CA-AB,termination_notice,answer,,pub-w58
+pub-ab-59,Can my employer make me pay for my uniform?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w59
+pub-ab-60,How many hours of rest must I get between shifts?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w60
+pub-ab-61,How much bereavement leave do I get?,en,2,,,CA-AB,,refusal,NO_SUPPORT,pub-w61
+pub-fed-56,At what point in a week do I start earning overtime pay?,en,1,,,CA,overtime_weekly,answer,,pub-w56
+pub-fed-57,Is there extra pay for working on a public holiday?,en,1,,,CA,public_holidays,answer,,pub-w57
+pub-fed-58,What notice does my employer owe me if they let me go?,en,1,,,CA,termination_notice,answer,,pub-w58
+pub-fed-59,Can my employer make me pay for my uniform?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w59
+pub-fed-60,How many hours of rest must I get between shifts?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w60
+pub-fed-61,How much bereavement leave do I get?,en,2,,,CA,,refusal,NO_SUPPORT,pub-w61
+pub-qc-01,After how many hours in a week does overtime pay start?,en,2,,,CA-QC,overtime_weekly,refusal,NOT_COVERED,
+pub-qc-02,I worked 48 hours last week. How many of those hours are overtime?,en,2,,,CA-QC,overtime_weekly,refusal,NOT_COVERED,
+pub-qc-03,Do I get overtime for working more than 8 hours in a day?,en,2,,,CA-QC,overtime_daily,refusal,NOT_COVERED,
+pub-qc-04,Can my employer average my hours over several weeks for overtime?,en,2,,,CA-QC,overtime_averaging,refusal,NOT_COVERED,
+pub-qc-05,Which days are public holidays?,en,2,,,CA-QC,public_holidays,refusal,NOT_COVERED,
+pub-qc-06,What am I owed if I work on a statutory holiday?,en,2,,,CA-QC,public_holidays,refusal,NOT_COVERED,
+pub-qc-07,How much vacation time do I get each year?,en,2,,,CA-QC,vacation,refusal,NOT_COVERED,
+pub-qc-08,How much vacation pay am I owed?,en,2,,,CA-QC,vacation,refusal,NOT_COVERED,
+pub-qc-09,Can my employer pay me instead of giving notice of termination?,en,2,,,CA-QC,termination_notice,refusal,NOT_COVERED,
+pub-qc-10,How many weeks of notice am I owed after five years?,en,2,,,CA-QC,termination_notice,refusal,NOT_COVERED,
+pub-qc-11,Am I entitled to severance pay?,en,2,,,CA-QC,severance_pay,refusal,NOT_COVERED,
+pub-qc-12,How is severance pay calculated?,en,2,,,CA-QC,severance_pay,refusal,NOT_COVERED,

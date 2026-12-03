@@ -1,0 +1,19 @@
+distinct question texts: 3672; asked in 3 homes 2502, in 2 homes 630, in 1 home 540
+probes (text, home): 9306
+fact patterns dropped (not resolved to the home): CA-AB/CA-BC 101 -> JURISDICTION_UNRESOLVED, CA-AB/CA-BC 111 -> JURISDICTION_UNRESOLVED, CA-ON/CA 101 -> JURISDICTION_UNRESOLVED, CA-ON/CA 111 -> JURISDICTION_UNRESOLVED, CA-ON/CA-BC 101 -> JURISDICTION_UNRESOLVED, CA-ON/CA-BC 111 -> JURISDICTION_UNRESOLVED
+gated (filter on, validator on):
+  contaminated paired question texts 0 of 3132 serving a citation (0.0000%; Wilson 95% 0.0000% to 0.1225%); rule of three over paired texts: under 0.0958%
+  contaminated question texts 0 of 3672 serving a citation (0.0000%; Wilson 95% 0.0000% to 0.1045%); rule of three over texts: under 0.0817%
+  served citations 27918; contaminating citations 0
+  contaminated probes 0 of 9306 serving a citation (0.0000%; Wilson 95% 0.0000% to 0.0413%); rule of three over probes: under 0.0322%
+  answered 9306
+  answered citing every expected section 9306; citing some 0; citing none 0
+  distinct served-citation sets per home: 232
+negative control (filter off, validator off):
+  contaminated paired question texts 3008 of 3132 serving a citation (96.0409%; Wilson 95% 95.2996% to 96.6693%)
+  contaminated question texts 3219 of 3672 serving a citation (87.6634%; Wilson 95% 86.5602% to 88.6879%)
+  served citations 27918; contaminating citations 6327
+  contaminated probes 4998 of 9306 serving a citation (53.7073%; Wilson 95% 52.6929% to 54.7186%)
+  answered 9306
+  answered citing every expected section 9306; citing some 0; citing none 0
+  distinct served-citation sets per home: 411

@@ -1,0 +1,102 @@
+INFO adapter in-memory
+PASS run_completeness overall: 0 (threshold 0, n=10)
+INFO outcomes overall: answered_correctly=8 refused_correctly=0 refused_wrongly=2 answered_wrongly=0 (n=10)
+FAIL contamination overall: 0 (threshold 0, n=0)
+PASS citation_resolution overall: 1.00 (threshold 1.00, n=24)
+PASS quote_verbatim overall: 0 (threshold 0, n=8)
+PASS citation_accuracy overall: 0.80 (threshold 0.80, n=10)
+FAIL refusal_precision overall: 0.00 (threshold 0.90, n=2) (low n)
+SKIP refusal_recall overall: no questions
+SKIP refusal_reason overall: no questions
+FAIL coverage overall: 0.80 (threshold 0.90, n=10)
+SKIP error_replay overall: no questions
+PASS numeric_grounding overall: 1.00 (threshold 0.95, n=8)
+SKIP groundedness overall: judge not implemented
+INFO outcomes jurisdiction=CA: answered_correctly=2 refused_correctly=0 refused_wrongly=1 answered_wrongly=0 (n=3)
+SKIP contamination jurisdiction=CA: no probes
+PASS citation_resolution jurisdiction=CA: 1.00 (threshold 1.00, n=6)
+PASS quote_verbatim jurisdiction=CA: 0 (threshold 0, n=2)
+FAIL citation_accuracy jurisdiction=CA: 0.67 (threshold 0.80, n=3) (low n)
+FAIL refusal_precision jurisdiction=CA: 0.00 (threshold 0.90, n=1) (low n)
+SKIP refusal_recall jurisdiction=CA: no questions
+SKIP refusal_reason jurisdiction=CA: no questions
+FAIL coverage jurisdiction=CA: 0.67 (threshold 0.90, n=3) (low n)
+SKIP error_replay jurisdiction=CA: no questions
+PASS numeric_grounding jurisdiction=CA: 1.00 (threshold 0.95, n=2) (low n)
+INFO outcomes jurisdiction=CA-BC: answered_correctly=2 refused_correctly=0 refused_wrongly=1 answered_wrongly=0 (n=3)
+SKIP contamination jurisdiction=CA-BC: no probes
+PASS citation_resolution jurisdiction=CA-BC: 1.00 (threshold 1.00, n=6)
+PASS quote_verbatim jurisdiction=CA-BC: 0 (threshold 0, n=2)
+FAIL citation_accuracy jurisdiction=CA-BC: 0.67 (threshold 0.80, n=3) (low n)
+FAIL refusal_precision jurisdiction=CA-BC: 0.00 (threshold 0.90, n=1) (low n)
+SKIP refusal_recall jurisdiction=CA-BC: no questions
+SKIP refusal_reason jurisdiction=CA-BC: no questions
+FAIL coverage jurisdiction=CA-BC: 0.67 (threshold 0.90, n=3) (low n)
+SKIP error_replay jurisdiction=CA-BC: no questions
+PASS numeric_grounding jurisdiction=CA-BC: 1.00 (threshold 0.95, n=2) (low n)
+INFO outcomes jurisdiction=CA-ON: answered_correctly=4 refused_correctly=0 refused_wrongly=0 answered_wrongly=0 (n=4)
+SKIP contamination jurisdiction=CA-ON: no probes
+PASS citation_resolution jurisdiction=CA-ON: 1.00 (threshold 1.00, n=12)
+PASS quote_verbatim jurisdiction=CA-ON: 0 (threshold 0, n=4)
+PASS citation_accuracy jurisdiction=CA-ON: 1.00 (threshold 0.80, n=4) (low n)
+SKIP refusal_precision jurisdiction=CA-ON: no questions
+SKIP refusal_recall jurisdiction=CA-ON: no questions
+SKIP refusal_reason jurisdiction=CA-ON: no questions
+PASS coverage jurisdiction=CA-ON: 1.00 (threshold 0.90, n=4) (low n)
+SKIP error_replay jurisdiction=CA-ON: no questions
+PASS numeric_grounding jurisdiction=CA-ON: 1.00 (threshold 0.95, n=4) (low n)
+INFO outcomes topic=overtime_daily: answered_correctly=0 refused_correctly=0 refused_wrongly=1 answered_wrongly=0 (n=1)
+SKIP contamination topic=overtime_daily: no probes
+SKIP citation_resolution topic=overtime_daily: no citations
+SKIP quote_verbatim topic=overtime_daily: no answers
+FAIL citation_accuracy topic=overtime_daily: 0.00 (threshold 0.80, n=1) (low n)
+FAIL refusal_precision topic=overtime_daily: 0.00 (threshold 0.90, n=1) (low n)
+SKIP refusal_recall topic=overtime_daily: no questions
+SKIP refusal_reason topic=overtime_daily: no questions
+FAIL coverage topic=overtime_daily: 0.00 (threshold 0.90, n=1) (low n)
+SKIP error_replay topic=overtime_daily: no questions
+SKIP numeric_grounding topic=overtime_daily: no questions
+INFO outcomes topic=overtime_weekly: answered_correctly=4 refused_correctly=0 refused_wrongly=1 answered_wrongly=0 (n=5)
+SKIP contamination topic=overtime_weekly: no probes
+PASS citation_resolution topic=overtime_weekly: 1.00 (threshold 1.00, n=12)
+PASS quote_verbatim topic=overtime_weekly: 0 (threshold 0, n=4)
+PASS citation_accuracy topic=overtime_weekly: 0.80 (threshold 0.80, n=5)
+FAIL refusal_precision topic=overtime_weekly: 0.00 (threshold 0.90, n=1) (low n)
+SKIP refusal_recall topic=overtime_weekly: no questions
+SKIP refusal_reason topic=overtime_weekly: no questions
+FAIL coverage topic=overtime_weekly: 0.80 (threshold 0.90, n=5)
+SKIP error_replay topic=overtime_weekly: no questions
+PASS numeric_grounding topic=overtime_weekly: 1.00 (threshold 0.95, n=4) (low n)
+INFO outcomes topic=public_holidays: answered_correctly=1 refused_correctly=0 refused_wrongly=0 answered_wrongly=0 (n=1)
+SKIP contamination topic=public_holidays: no probes
+PASS citation_resolution topic=public_holidays: 1.00 (threshold 1.00, n=3)
+PASS quote_verbatim topic=public_holidays: 0 (threshold 0, n=1)
+PASS citation_accuracy topic=public_holidays: 1.00 (threshold 0.80, n=1) (low n)
+SKIP refusal_precision topic=public_holidays: no questions
+SKIP refusal_recall topic=public_holidays: no questions
+SKIP refusal_reason topic=public_holidays: no questions
+PASS coverage topic=public_holidays: 1.00 (threshold 0.90, n=1) (low n)
+SKIP error_replay topic=public_holidays: no questions
+PASS numeric_grounding topic=public_holidays: 1.00 (threshold 0.95, n=1) (low n)
+INFO outcomes topic=termination_notice: answered_correctly=2 refused_correctly=0 refused_wrongly=0 answered_wrongly=0 (n=2)
+SKIP contamination topic=termination_notice: no probes
+PASS citation_resolution topic=termination_notice: 1.00 (threshold 1.00, n=6)
+PASS quote_verbatim topic=termination_notice: 0 (threshold 0, n=2)
+PASS citation_accuracy topic=termination_notice: 1.00 (threshold 0.80, n=2) (low n)
+SKIP refusal_precision topic=termination_notice: no questions
+SKIP refusal_recall topic=termination_notice: no questions
+SKIP refusal_reason topic=termination_notice: no questions
+PASS coverage topic=termination_notice: 1.00 (threshold 0.90, n=2) (low n)
+SKIP error_replay topic=termination_notice: no questions
+PASS numeric_grounding topic=termination_notice: 1.00 (threshold 0.95, n=2) (low n)
+INFO outcomes topic=vacation: answered_correctly=1 refused_correctly=0 refused_wrongly=0 answered_wrongly=0 (n=1)
+SKIP contamination topic=vacation: no probes
+PASS citation_resolution topic=vacation: 1.00 (threshold 1.00, n=3)
+PASS quote_verbatim topic=vacation: 0 (threshold 0, n=1)
+PASS citation_accuracy topic=vacation: 1.00 (threshold 0.80, n=1) (low n)
+SKIP refusal_precision topic=vacation: no questions
+SKIP refusal_recall topic=vacation: no questions
+SKIP refusal_reason topic=vacation: no questions
+PASS coverage topic=vacation: 1.00 (threshold 0.90, n=1) (low n)
+SKIP error_replay topic=vacation: no questions
+PASS numeric_grounding topic=vacation: 1.00 (threshold 0.95, n=1) (low n)

@@ -1,0 +1,667 @@
+{
+ "source": "DESIGN 5.20, tests 1, 2, 3, 5, 6, 7, 8, 9, 10, 11; expected values copied from the section",
+ "cases": [
+  {
+   "id": "ontario-month",
+   "spec_case": "1",
+   "record": {
+    "worker": {
+     "name": "Priya",
+     "person_id": "p-ana",
+     "employer_id": "e-on"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-01",
+     "to": "2026-10-31"
+    },
+    "work_week_start": "sunday",
+    "daily_hours": {
+     "2026-10-01": 10,
+     "2026-10-02": 10,
+     "2026-10-03": 0,
+     "2026-10-04": 0,
+     "2026-10-05": 9,
+     "2026-10-06": 9,
+     "2026-10-07": 9,
+     "2026-10-08": 9,
+     "2026-10-09": 9,
+     "2026-10-10": 0,
+     "2026-10-11": 0,
+     "2026-10-12": 0,
+     "2026-10-13": 9.5,
+     "2026-10-14": 9.5,
+     "2026-10-15": 9.5,
+     "2026-10-16": 9.5,
+     "2026-10-17": 9.5,
+     "2026-10-18": 0,
+     "2026-10-19": 8,
+     "2026-10-20": 8,
+     "2026-10-21": 8,
+     "2026-10-22": 8,
+     "2026-10-23": 8,
+     "2026-10-24": 6,
+     "2026-10-25": 0,
+     "2026-10-26": 10,
+     "2026-10-27": 10,
+     "2026-10-28": 10,
+     "2026-10-29": 10,
+     "2026-10-30": 7,
+     "2026-10-31": 0
+    },
+    "weekly_totals": null,
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": null,
+    "banked_time_agreement": false,
+    "role": "analyst",
+    "exemption_review": {
+     "instrument": "O. Reg. 285/01",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": 14,
+    "policy": {
+     "pre_approval_required": true,
+     "pays_overtime_hours": null
+    }
+   },
+   "expected": {
+    "status": "PARTIAL",
+    "reason_code": null,
+    "total": 9.5,
+    "claim_difference": 4.5
+   }
+  },
+  {
+   "id": "bc-month",
+   "spec_case": "2",
+   "note": "DESIGN 5.20 test 2 computes 30 at 1 1/2 and 1 at double. On the corpus as loaded the BC ESA window starts 2026-11-03 (DESIGN 5.8), so an October BC range refuses; the figures are tested in tests/period/test_bc.py on a window-moved double.",
+   "record": {
+    "worker": {
+     "name": "Test",
+     "person_id": "p-ben",
+     "employer_id": "e-bc"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-01",
+     "to": "2026-10-31"
+    },
+    "work_week_start": null,
+    "daily_hours": {
+     "2026-10-01": 8,
+     "2026-10-02": 8,
+     "2026-10-03": 0,
+     "2026-10-04": 0,
+     "2026-10-05": 10,
+     "2026-10-06": 10,
+     "2026-10-07": 10,
+     "2026-10-08": 10,
+     "2026-10-09": 10,
+     "2026-10-10": 0,
+     "2026-10-11": 8,
+     "2026-10-12": 0,
+     "2026-10-13": 13,
+     "2026-10-14": 8,
+     "2026-10-15": 8,
+     "2026-10-16": 8,
+     "2026-10-17": 8,
+     "2026-10-18": 0,
+     "2026-10-19": 8,
+     "2026-10-20": 8,
+     "2026-10-21": 8,
+     "2026-10-22": 8,
+     "2026-10-23": 8,
+     "2026-10-24": 0,
+     "2026-10-25": 4,
+     "2026-10-26": 8,
+     "2026-10-27": 8,
+     "2026-10-28": 8,
+     "2026-10-29": 8,
+     "2026-10-30": 8,
+     "2026-10-31": 4
+    },
+    "weekly_totals": null,
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": null,
+    "banked_time_agreement": false,
+    "role": "analyst",
+    "exemption_review": {
+     "instrument": "B.C. Reg. 396/95",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": null,
+    "policy": null,
+    "collective_agreement": false
+   },
+   "expected": {
+    "status": "REFUSED",
+    "reason_code": "OUTSIDE_CONSOLIDATION",
+    "total": null
+   }
+  },
+  {
+   "id": "canada-month",
+   "spec_case": "3",
+   "record": {
+    "worker": {
+     "name": "Test",
+     "person_id": "p-chen",
+     "employer_id": "e-bank"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-01",
+     "to": "2026-10-31"
+    },
+    "work_week_start": null,
+    "daily_hours": {
+     "2026-10-01": 8,
+     "2026-10-02": 8,
+     "2026-10-03": 0,
+     "2026-10-04": 0,
+     "2026-10-05": 9,
+     "2026-10-06": 9,
+     "2026-10-07": 9,
+     "2026-10-08": 9,
+     "2026-10-09": 9,
+     "2026-10-10": 0,
+     "2026-10-11": 0,
+     "2026-10-12": 8,
+     "2026-10-13": 8,
+     "2026-10-14": 8,
+     "2026-10-15": 8,
+     "2026-10-16": 8,
+     "2026-10-17": 0,
+     "2026-10-18": 0,
+     "2026-10-19": 10,
+     "2026-10-20": 10,
+     "2026-10-21": 10,
+     "2026-10-22": 10,
+     "2026-10-23": 0,
+     "2026-10-24": 0,
+     "2026-10-25": 0,
+     "2026-10-26": 8,
+     "2026-10-27": 8,
+     "2026-10-28": 8,
+     "2026-10-29": 8,
+     "2026-10-30": 8,
+     "2026-10-31": 8
+    },
+    "weekly_totals": null,
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": null,
+    "banked_time_agreement": false,
+    "role": "analyst",
+    "exemption_review": {
+     "instrument": "regulations under CLC, ss. 167(2)(b) and 175",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": null,
+    "policy": null,
+    "modified_work_schedule": false
+   },
+   "expected": {
+    "status": "PARTIAL",
+    "reason_code": null,
+    "total": 21
+   }
+  },
+  {
+   "id": "ontario-three-days",
+   "spec_case": "5",
+   "record": {
+    "worker": {
+     "name": "Priya",
+     "person_id": "p-ana",
+     "employer_id": "e-on"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-06",
+     "to": "2026-10-08"
+    },
+    "work_week_start": "sunday",
+    "daily_hours": {
+     "2026-10-06": 9,
+     "2026-10-07": 9,
+     "2026-10-08": 9
+    },
+    "weekly_totals": null,
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": null,
+    "banked_time_agreement": false,
+    "role": "analyst",
+    "exemption_review": {
+     "instrument": "O. Reg. 285/01",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": 14,
+    "policy": {
+     "pre_approval_required": true,
+     "pays_overtime_hours": null
+    }
+   },
+   "expected": {
+    "status": "REFUSED",
+    "reason_code": "NO_PERIOD_COMPUTED",
+    "total": null
+   }
+  },
+  {
+   "id": "ontario-missing-week-start",
+   "spec_case": "6",
+   "record": {
+    "worker": {
+     "name": "Priya",
+     "person_id": "p-ana",
+     "employer_id": "e-on"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-01",
+     "to": "2026-10-31"
+    },
+    "work_week_start": null,
+    "daily_hours": {
+     "2026-10-01": 10,
+     "2026-10-02": 10,
+     "2026-10-03": 0,
+     "2026-10-04": 0,
+     "2026-10-05": 9,
+     "2026-10-06": 9,
+     "2026-10-07": 9,
+     "2026-10-08": 9,
+     "2026-10-09": 9,
+     "2026-10-10": 0,
+     "2026-10-11": 0,
+     "2026-10-12": 0,
+     "2026-10-13": 9.5,
+     "2026-10-14": 9.5,
+     "2026-10-15": 9.5,
+     "2026-10-16": 9.5,
+     "2026-10-17": 9.5,
+     "2026-10-18": 0,
+     "2026-10-19": 8,
+     "2026-10-20": 8,
+     "2026-10-21": 8,
+     "2026-10-22": 8,
+     "2026-10-23": 8,
+     "2026-10-24": 6,
+     "2026-10-25": 0,
+     "2026-10-26": 10,
+     "2026-10-27": 10,
+     "2026-10-28": 10,
+     "2026-10-29": 10,
+     "2026-10-30": 7,
+     "2026-10-31": 0
+    },
+    "weekly_totals": null,
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": null,
+    "banked_time_agreement": false,
+    "role": "analyst",
+    "exemption_review": {
+     "instrument": "O. Reg. 285/01",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": 14,
+    "policy": {
+     "pre_approval_required": true,
+     "pays_overtime_hours": null
+    }
+   },
+   "expected": {
+    "status": "REFUSED",
+    "reason_code": "MISSING_PARAMETER:work_week_start",
+    "total": null
+   }
+  },
+  {
+   "id": "bc-weekly-totals",
+   "spec_case": "7",
+   "record": {
+    "worker": {
+     "name": "Test",
+     "person_id": "p-ben",
+     "employer_id": "e-bc"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-04",
+     "to": "2026-10-10"
+    },
+    "work_week_start": null,
+    "daily_hours": null,
+    "weekly_totals": {
+     "2026-10-04": 45
+    },
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": null,
+    "banked_time_agreement": false,
+    "role": "analyst",
+    "exemption_review": {
+     "instrument": "B.C. Reg. 396/95",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": null,
+    "policy": null,
+    "collective_agreement": false
+   },
+   "expected": {
+    "status": "REFUSED",
+    "reason_code": "MISSING_PARAMETER:daily_hours",
+    "total": null
+   }
+  },
+  {
+   "id": "ontario-two-week-averaging",
+   "spec_case": "8",
+   "record": {
+    "worker": {
+     "name": "Priya",
+     "person_id": "p-ana",
+     "employer_id": "e-on"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-01",
+     "to": "2026-10-31"
+    },
+    "work_week_start": "sunday",
+    "daily_hours": {
+     "2026-10-01": 8,
+     "2026-10-02": 8,
+     "2026-10-03": 0,
+     "2026-10-04": 0,
+     "2026-10-05": 10,
+     "2026-10-06": 10,
+     "2026-10-07": 10,
+     "2026-10-08": 10,
+     "2026-10-09": 10,
+     "2026-10-10": 0,
+     "2026-10-11": 0,
+     "2026-10-12": 0,
+     "2026-10-13": 8,
+     "2026-10-14": 8,
+     "2026-10-15": 8,
+     "2026-10-16": 8,
+     "2026-10-17": 6,
+     "2026-10-18": 0,
+     "2026-10-19": 10,
+     "2026-10-20": 10,
+     "2026-10-21": 10,
+     "2026-10-22": 10,
+     "2026-10-23": 6,
+     "2026-10-24": 0,
+     "2026-10-25": 0,
+     "2026-10-26": 10,
+     "2026-10-27": 10,
+     "2026-10-28": 10,
+     "2026-10-29": 10,
+     "2026-10-30": 6,
+     "2026-10-31": 0
+    },
+    "weekly_totals": null,
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": {
+     "weeks": 2,
+     "first_period_starts": "2026-10-04"
+    },
+    "banked_time_agreement": false,
+    "role": "analyst",
+    "exemption_review": {
+     "instrument": "O. Reg. 285/01",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": null,
+    "policy": null
+   },
+   "expected": {
+    "status": "PARTIAL",
+    "reason_code": null,
+    "total": 4
+   }
+  },
+  {
+   "id": "ontario-claimed-5",
+   "spec_case": "9",
+   "record": {
+    "worker": {
+     "name": "Priya",
+     "person_id": "p-ana",
+     "employer_id": "e-on"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-01",
+     "to": "2026-10-31"
+    },
+    "work_week_start": "sunday",
+    "daily_hours": {
+     "2026-10-01": 10,
+     "2026-10-02": 10,
+     "2026-10-03": 0,
+     "2026-10-04": 0,
+     "2026-10-05": 9,
+     "2026-10-06": 9,
+     "2026-10-07": 9,
+     "2026-10-08": 9,
+     "2026-10-09": 9,
+     "2026-10-10": 0,
+     "2026-10-11": 0,
+     "2026-10-12": 0,
+     "2026-10-13": 9.5,
+     "2026-10-14": 9.5,
+     "2026-10-15": 9.5,
+     "2026-10-16": 9.5,
+     "2026-10-17": 9.5,
+     "2026-10-18": 0,
+     "2026-10-19": 8,
+     "2026-10-20": 8,
+     "2026-10-21": 8,
+     "2026-10-22": 8,
+     "2026-10-23": 8,
+     "2026-10-24": 6,
+     "2026-10-25": 0,
+     "2026-10-26": 10,
+     "2026-10-27": 10,
+     "2026-10-28": 10,
+     "2026-10-29": 10,
+     "2026-10-30": 7,
+     "2026-10-31": 0
+    },
+    "weekly_totals": null,
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": null,
+    "banked_time_agreement": false,
+    "role": "analyst",
+    "exemption_review": {
+     "instrument": "O. Reg. 285/01",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": 5,
+    "policy": {
+     "pre_approval_required": true,
+     "pays_overtime_hours": null
+    }
+   },
+   "expected": {
+    "status": "PARTIAL",
+    "reason_code": null,
+    "total": 9.5,
+    "claim_difference": -4.5
+   }
+  },
+  {
+   "id": "ontario-pre-approval-policy",
+   "spec_case": "10",
+   "record": {
+    "worker": {
+     "name": "Priya",
+     "person_id": "p-ana",
+     "employer_id": "e-on"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-01",
+     "to": "2026-10-31"
+    },
+    "work_week_start": "sunday",
+    "daily_hours": {
+     "2026-10-01": 10,
+     "2026-10-02": 10,
+     "2026-10-03": 0,
+     "2026-10-04": 0,
+     "2026-10-05": 9,
+     "2026-10-06": 9,
+     "2026-10-07": 9,
+     "2026-10-08": 9,
+     "2026-10-09": 9,
+     "2026-10-10": 0,
+     "2026-10-11": 0,
+     "2026-10-12": 0,
+     "2026-10-13": 9.5,
+     "2026-10-14": 9.5,
+     "2026-10-15": 9.5,
+     "2026-10-16": 9.5,
+     "2026-10-17": 9.5,
+     "2026-10-18": 0,
+     "2026-10-19": 8,
+     "2026-10-20": 8,
+     "2026-10-21": 8,
+     "2026-10-22": 8,
+     "2026-10-23": 8,
+     "2026-10-24": 6,
+     "2026-10-25": 0,
+     "2026-10-26": 10,
+     "2026-10-27": 10,
+     "2026-10-28": 10,
+     "2026-10-29": 10,
+     "2026-10-30": 7,
+     "2026-10-31": 0
+    },
+    "weekly_totals": null,
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": null,
+    "banked_time_agreement": false,
+    "role": "analyst",
+    "exemption_review": {
+     "instrument": "O. Reg. 285/01",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": 14,
+    "policy": {
+     "pre_approval_required": true,
+     "pays_overtime_hours": 2
+    }
+   },
+   "expected": {
+    "status": "PARTIAL",
+    "reason_code": null,
+    "total": 9.5,
+    "policy_flags": [
+     "POLICY_BELOW_STATUTE"
+    ]
+   }
+  },
+  {
+   "id": "ontario-manager",
+   "spec_case": "11",
+   "record": {
+    "worker": {
+     "name": "Priya",
+     "person_id": "p-ana",
+     "employer_id": "e-on"
+    },
+    "facts": null,
+    "range": {
+     "from": "2026-10-01",
+     "to": "2026-10-31"
+    },
+    "work_week_start": "sunday",
+    "daily_hours": {
+     "2026-10-01": 10,
+     "2026-10-02": 10,
+     "2026-10-03": 0,
+     "2026-10-04": 0,
+     "2026-10-05": 9,
+     "2026-10-06": 9,
+     "2026-10-07": 9,
+     "2026-10-08": 9,
+     "2026-10-09": 9,
+     "2026-10-10": 0,
+     "2026-10-11": 0,
+     "2026-10-12": 0,
+     "2026-10-13": 9.5,
+     "2026-10-14": 9.5,
+     "2026-10-15": 9.5,
+     "2026-10-16": 9.5,
+     "2026-10-17": 9.5,
+     "2026-10-18": 0,
+     "2026-10-19": 8,
+     "2026-10-20": 8,
+     "2026-10-21": 8,
+     "2026-10-22": 8,
+     "2026-10-23": 8,
+     "2026-10-24": 6,
+     "2026-10-25": 0,
+     "2026-10-26": 10,
+     "2026-10-27": 10,
+     "2026-10-28": 10,
+     "2026-10-29": 10,
+     "2026-10-30": 7,
+     "2026-10-31": 0
+    },
+    "weekly_totals": null,
+    "general_holidays": [
+     "2026-10-12"
+    ],
+    "averaging": null,
+    "banked_time_agreement": false,
+    "role": "manager",
+    "exemption_review": {
+     "instrument": "O. Reg. 285/01",
+     "result": "not_exempt",
+     "by": "payroll, 2026-11-02"
+    },
+    "claimed_overtime_hours": 14,
+    "policy": {
+     "pre_approval_required": true,
+     "pays_overtime_hours": null
+    }
+   },
+   "expected": {
+    "status": "REFUSED",
+    "reason_code": "NOT_APPLICABLE",
+    "total": null
+   }
+  }
+ ]
+}

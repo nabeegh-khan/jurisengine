@@ -1,0 +1,15 @@
+detection cases: 532; non-recurrence replays: 100
+detection: wrong responses scored wrong 507 of 507 (1.0000; Wilson 95% 0.9925 to 1.0000)
+detection: right responses scored right 25 of 25 (1.0000; Wilson 95% 0.8668 to 1.0000)
+  logged: 25 of 25 (1.0000; Wilson 95% 0.8668 to 1.0000)
+  wrong_section: 92 of 92 (1.0000; Wilson 95% 0.9599 to 1.0000)
+  sibling_topic: 159 of 159 (1.0000; Wilson 95% 0.9764 to 1.0000)
+  wrong_jurisdiction: 72 of 72 (1.0000; Wilson 95% 0.9493 to 1.0000)
+  wrong_code: 159 of 159 (1.0000; Wilson 95% 0.9764 to 1.0000)
+detection failures: 0
+non-recurrence: correct outcome 100 of 100 (1.0000; Wilson 95% 0.9630 to 1.0000)
+  row_date: 25 of 25 (1.0000; Wilson 95% 0.8668 to 1.0000)
+  before_window: 25 of 25 (1.0000; Wilson 95% 0.8668 to 1.0000)
+  after_read_date: 25 of 25 (1.0000; Wilson 95% 0.8668 to 1.0000)
+  far_date: 25 of 25 (1.0000; Wilson 95% 0.8668 to 1.0000)
+non-recurrence failures: 0

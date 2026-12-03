@@ -1,0 +1,16 @@
+[
+  {"topic": "severance_pay", "all_of": [], "any_of": ["severance"], "refines": "termination_notice"},
+  {"topic": "vacation", "all_of": [], "any_of": ["vacation", "annual leave"]},
+  {"topic": "public_holidays", "all_of": [], "any_of": ["public holiday", "statutory holiday", "stat holiday", "general holiday", "holiday pay", "paid holiday"]},
+  {"topic": "termination_notice", "all_of": [], "any_of": ["terminate", "terminated", "terminating", "termination", "dismissed", "dismissal", "fired", "laid off", "layoff", "lay off", "let go", "pay in lieu", "notice period", "weeks of notice", "weeks' notice", "week's notice"]},
+  {"topic": "overtime_averaging", "all_of": ["overtime"], "any_of": ["averaging agreement", "averaging arrangement", "averaging period", "agreement to average", "average my hours", "average our hours", "hours are averaged", "hours averaged", "hours of work be averaged", "hours of work are averaged", "hours of work may be averaged", "hours of work averaged"], "refines": ["overtime_weekly", "overtime_daily"]},
+  {"topic": "overtime_daily", "all_of": ["overtime"], "any_of": ["hours a day", "hour a day", "in a day", "per day", "daily", "in one day"], "refines": "overtime_weekly"},
+  {"topic": "overtime_weekly", "all_of": [], "any_of": ["overtime"]},
+  {"topic": "non_compete", "all_of": [], "any_of": ["non-compete", "non compete", "non-competition"]},
+  {"topic": "whmis", "all_of": [], "any_of": ["whmis", "hazardous product", "hazardous material", "hazardous substance", "safety data sheet"]},
+  {"topic": "ohs_awareness", "all_of": [], "any_of": ["health and safety awareness", "safety awareness training", "health and safety training"]},
+  {"topic": "workplace_harassment", "all_of": [], "any_of": ["harassment", "harassed", "harassing", "bullying", "bullied"]},
+  {"topic": "accessibility", "all_of": [], "any_of": ["accessibility", "accessibility plan", "accessibility standard"]},
+  {"topic": "workplace_privacy", "all_of": [], "any_of": ["privacy", "personal information", "employee personal information", "personal employee information"]},
+  {"topic": "cybersecurity", "all_of": [], "any_of": ["cybersecurity", "cyber security", "cyberattack", "cyber attack", "ransomware"]}
+]

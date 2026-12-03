@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["yul1"],
+  "functions": {
+    "app.py": {
+      "excludeFiles": "{.env*,**/.env*,.github/**,.git*,.python-version,README.md,uv.lock,build/**,.pytest_cache/**,db/**,docs/**,scripts/**,tests/**,data/c*/**,data/s*/**,data/p*/**,data/dev/**,data/r*/**,data/e*/**,data/l*/**,data/demo/s*,**/__pycache__/**,**/*.egg-info/**}"
+    }
+  }
+}

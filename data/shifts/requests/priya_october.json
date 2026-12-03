@@ -1,0 +1,7 @@
+{
+  "employee_key": "emp-1a2b3c09",
+  "range": {"from": "2026-10-01", "to": "2026-10-31"},
+  "general_holidays": ["2026-10-12"],
+  "claimed_overtime_hours": 14,
+  "policy": null
+}

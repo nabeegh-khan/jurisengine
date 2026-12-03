@@ -1,0 +1,5 @@
+{
+  "record_id": "on-worker",
+  "question": "How much overtime is this employee owed this week?",
+  "draft": "wrong_province_draft.json"
+}

@@ -1,0 +1,10 @@
+model haiku: 31 questions, 16 reached generation
+answered by the model: 13/16
+rejection rate: 3/16 model replies
+fallback rate: 3/16 (ungrounded_number 3)
+bleed: extractive 0/16, llm_phrased 0/16
+citation validity (D3 validate step clean, over answers that reached it): extractive 16/16, llm_phrased 16/16
+sentence bleed: 0/13 served model sentences name another jurisdiction or a law outside Canada
+served sentences failing the final check: 1/13 (the generator's sentence rules re-applied offline)
+same outcome as extractive (status, code, jurisdiction, citations): 31/31
+cost (usage.cost, USD): 0.01641

@@ -1,0 +1,121 @@
+name: ci
+
+# Integrity checks (DESIGN section 4) run before the tests; then the service
+# answers the 40 seed questions on both adapters (in-memory, then Postgres loaded
+# from the same files, DESIGN 5.4) and the harness (section 6) gates on each run.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks-and-tests:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 15
+    services:
+      postgres:
+        # pgvector 0.8.7 on Postgres 17, pinned by digest (docs/DECISIONS.md)
+        image: pgvector/pgvector:0.8.7-pg17-bookworm@sha256:7d0a41464797aeb9862dfdc0bbf1526b82cfd324cdd8036df19e3545f4a9ccb8
+        env:
+          POSTGRES_USER: jrag
+          POSTGRES_PASSWORD: jrag-ci-only
+          POSTGRES_DB: jrag
+        ports:
+          - 127.0.0.1:5432:5432
+        options: >-
+          --health-cmd "pg_isready -U jrag -d jrag"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      JRAG_DATABASE_URL: postgresql://jrag:jrag-ci-only@localhost:5432/jrag
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python -m pip install -e ".[test,web]"
+      - name: Integrity checks
+        run: python -m jurisengine.checks --fixtures data/corpus --seed data/seed --locales locales --terms data/terms/term_pair.csv --as-of 2026-11-12
+      - name: Tests (the scale rows run in the scale-evaluation job)
+        if: ${{ !cancelled() }}
+        run: python -m pytest -m "not scale"
+      - name: Evaluation run (in-memory service, fixed as-of)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.service.cli run --fixtures data/corpus --seed data/seed --as-of 2026-11-12 --out run.jsonl
+      - name: Evaluation harness (hard gates fail the build, D7)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.harness --run run.jsonl --fixtures data/corpus --seed data/seed --adapter in-memory
+      - name: Probe set checks (remote-worker and split-week probes, DESIGN 5.3)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.checks --fixtures data/corpus --seed data/seed --questions data/probes --locales locales --as-of 2026-11-12
+      - name: Probe set run (in-memory service, fixed as-of)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.service.cli run --fixtures data/corpus --seed data/seed --questions data/probes --as-of 2026-11-12 --out probes.jsonl
+      - name: Probe set harness (hard gates fail the build, D7)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.harness --run probes.jsonl --fixtures data/corpus --seed data/seed --questions data/probes --adapter in-memory
+      - name: Licence refusal set (DESIGN 6.13; exits 1 when a probe is answered or cites a section)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.harness.licence_refusals .
+
+      - name: Load the service container (DESIGN 5.4)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.load --fixtures data/corpus --seed data/seed
+      - name: Integrity checks on the loaded database (DESIGN 4, database mode)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.checks --database --locales locales --as-of 2026-11-12
+      - name: Evaluation run (Postgres adapter, fixed as-of)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.service.cli run --adapter postgres --seed data/seed --as-of 2026-11-12 --out run-postgres.jsonl
+      - name: Evaluation harness on the Postgres adapter (hard gates fail the build, D7, D9)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.harness --run run-postgres.jsonl --fixtures data/corpus --seed data/seed --adapter postgres
+      # DESIGN 5.18 (verifier of #116): the probes, concept refusals and Alberta cells through Postgres too
+      - name: Probe run (Postgres adapter, fixed as-of)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.service.cli run --adapter postgres --seed data/seed --questions data/probes --as-of 2026-11-12 --out probes-postgres.jsonl
+      - name: Probe harness on the Postgres adapter (hard gates fail the build)
+        if: ${{ !cancelled() }}
+        run: python -m jurisengine.harness --run probes-postgres.jsonl --fixtures data/corpus --seed data/seed --questions data/probes --adapter postgres
+
+  scale-evaluation:
+    # DESIGN 6.9: the distinct paired probes, gated and negative-control rows over the same set,
+    # re-scored against the committed report. Several minutes per row, so not in the main job.
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 75  # the rows run twice: once to write the report, once in the tests
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python -m pip install -e ".[test,web]"  # collection imports every test module, web ones included
+      - name: Write the scale report (the committed report.txt is taken from this artifact)
+        run: python -m jurisengine.harness.distinct . --report distinct-report.txt
+      - name: Upload the scale report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: distinct-report
+          path: distinct-report.txt
+          if-no-files-found: error
+      - name: Scale rows (contamination gated and negative control, DESIGN 6.9)
+        if: ${{ !cancelled() }}
+        run: python -m pytest -m scale

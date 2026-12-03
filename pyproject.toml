@@ -1,0 +1,35 @@
+[project]
+name = "jurisengine"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "psycopg[binary]==3.3.6",
+    "pgvector==0.5.1",
+    # In the base list, not the web extra: the host's build installs only these (DESIGN 5.12
+    # step 3, DECISIONS). Version read on PyPI 12 Nov 2026.
+    "fastapi==0.162.0",
+    # IANA time zones for zoneinfo (DESIGN 5.21: shift boundaries in the location's zone); the
+    # machine's Python has no tz database. Version read on PyPI 13 Nov 2026 (IANA 2026f).
+    "tzdata==2026.6",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1"]
+# D10: embedded Postgres + pgvector for local and test runs (CI uses a service container)
+local = ["pgserver==0.1.4"]
+# DESIGN 5.10 demo page, local server and test client; versions read on PyPI 12 Nov 2026
+# (DECISIONS). FastAPI itself is a base dependency (5.12 step 3).
+web = ["uvicorn==0.54.0", "httpx==0.28.1"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = ["db: needs Postgres with pgvector at JRAG_DATABASE_URL",
+           "scale: a full scale-evaluation row (minutes); CI runs these in the scale-evaluation job (DESIGN 6.9)"]

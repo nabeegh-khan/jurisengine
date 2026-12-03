@@ -1,0 +1,6 @@
+licence refusal set (DESIGN 6.13): n 16; refused NOT_COVERED with no citation 16
+  jurisdictions (8): CA-MB, CA-NL, CA-NS, CA-NT, CA-NU, CA-PE, CA-QC, CA-SK
+  question: I worked 46 hours this week. How much overtime am I owed?
+  typed_location: n 8; refused NOT_COVERED with no citation 8
+  worker_record: n 8; refused NOT_COVERED with no citation 8
+failed probes: 0

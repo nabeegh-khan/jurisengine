@@ -1,0 +1,7 @@
+id,instrument_id,question_id,wrong_value,correct_value,failure_class
+err01,on-esa-2000,q01,overtime after 40 hours a week (6 hours owed),"overtime after 44 hours a week (2 hours owed), ESA 2000 s. 22(1)",other_jurisdiction_threshold
+err02,bc-esa-1996,q04,no daily overtime in British Columbia,"1 1/2 times for time over 8 hours a day, double over 12, BC ESA s. 40(1)",missed_rule
+err03,on-esa-2000,q06,overtime pay after 8 hours in a day,no daily overtime pay; ESA 2000 s. 17(1) caps daily hours and s. 22(1) is weekly,imported_rule
+err04,ca-clc-1985,q09,three weeks of vacation after one year,"two weeks after one year; three after five consecutive years, CLC s. 184",wrong_threshold
+err05,bc-esa-1996,q13,severance pay owed in addition to notice,"no separate severance pay on an individual termination; after three consecutive months, compensation for length of service is owed unless discharged by written notice of the required length, shorter notice combined with money, or the employee quitting, retiring or being dismissed for just cause, BC ESA s. 63(3) (group termination under s. 64 aside)",imported_rule
+err06,on-esa-2000,q12,severance pay after one year of employment,"five years or more, and a payroll of $2.5 million or more or a qualifying discontinuance, ESA 2000 s. 64(1)",wrong_threshold

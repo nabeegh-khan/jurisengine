@@ -1,0 +1,10 @@
+model flash-lite: 40 questions, 27 reached generation
+answered by the model: 25/27
+rejection rate: 2/27 model replies
+fallback rate: 2/27 (ungrounded_number 2)
+bleed: extractive 0/27, llm_phrased 0/27
+citation validity (D3 validate step clean, over answers that reached it): extractive 27/27, llm_phrased 27/27
+sentence bleed: 0/25 served model sentences name another jurisdiction or a law outside Canada
+served sentences failing the final check: 1/25 (the generator's sentence rules re-applied offline)
+same outcome as extractive (status, code, jurisdiction, citations): 20/40
+cost (usage.cost, USD): 0.00651

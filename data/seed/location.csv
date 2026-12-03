@@ -1,0 +1,11 @@
+id,jurisdiction,exists_from,exists_to
+l-tor,CA-ON,2025-01-01,
+l-ott,CA-ON,2025-01-01,
+l-van,CA-BC,2025-01-01,
+l-home-dev,CA-BC,2025-01-01,
+l-mtl,CA-QC,2025-01-01,
+l-home-oz,CA-QC,2025-01-01,
+l-vic,CA-BC,2018-01-01,
+l-cgy,CA-AB,2020-01-01,
+l-home-rio,CA-QC,2025-01-01,
+l-fre,CA-NB,2020-01-01,

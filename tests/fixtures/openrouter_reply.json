@@ -1,0 +1,23 @@
+{
+  "id": "gen-recorded",
+  "provider": "Anthropic",
+  "model": "anthropic/claude-haiku-4.5",
+  "object": "chat.completion",
+  "created": 1794700000,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {"role": "assistant", "content": "{}", "refusal": null, "reasoning": null}
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 412,
+    "completion_tokens": 58,
+    "total_tokens": 470,
+    "cost": 0.000702,
+    "is_byok": false
+  }
+}

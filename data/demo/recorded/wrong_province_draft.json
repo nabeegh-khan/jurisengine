@@ -1,0 +1,28 @@
+{
+  "id": "prepared-draft-wrong-province",
+  "provider": "none",
+  "model": "none (prepared draft)",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"answer\": \"Overtime is owed for hours worked over 44 in a work week.\", \"cited\": [\"on-esa-2000:s22(1)\", \"bc-esa-1996:s40\"]}",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "cost": 0,
+    "is_byok": false
+  },
+  "note": "Hand-written for the validator check (DESIGN 5.31): no model produced this reply. The envelope follows the recorded format of tests/fixtures/openrouter_reply.json."
+}

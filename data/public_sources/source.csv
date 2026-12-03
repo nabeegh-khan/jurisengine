@@ -1,0 +1,258 @@
+id,jurisdiction,topic,text,url,read_date,kind
+pub-on-01,CA-ON,overtime_weekly,After how many hours in a week does overtime pay start?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-02,CA-ON,overtime_weekly,What is the overtime rate for hours past the weekly limit?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-03,CA-ON,overtime_weekly,I worked 48 hours last week. How many of those hours are overtime?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-04,CA-ON,overtime_weekly,Does my employer have to pay overtime if I agreed to work extra hours?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-05,CA-ON,overtime_weekly,Is overtime pay calculated on my regular rate of pay?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-06,CA-ON,overtime_weekly,Can my employer give me time off instead of paying overtime?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-07,CA-ON,overtime_weekly,I am paid a salary. Am I still owed overtime?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-08,CA-ON,overtime_weekly,Do hours I worked from home count toward overtime?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-09,CA-ON,overtime_weekly,How many hours can I work in a week before I get overtime?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-10,CA-ON,overtime_weekly,Is there a maximum number of overtime hours I can be asked to work?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-11,CA-ON,overtime_daily,Do I get overtime for working more than 8 hours in a day?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-12,CA-ON,overtime_daily,Is overtime paid daily or only by the week?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-13,CA-ON,overtime_daily,I worked a 12-hour shift. Do I get overtime for that day?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-14,CA-ON,overtime_averaging,Can my employer average my hours over several weeks for overtime?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-15,CA-ON,overtime_averaging,How does an overtime averaging agreement work?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-16,CA-ON,overtime_averaging,What happens to my overtime if my hours are averaged over two weeks?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-17,CA-ON,overtime_averaging,Does an averaging arrangement for overtime need to be in writing?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-18,CA-ON,public_holidays,Which days are public holidays?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays,2026-11-14,own_words
+pub-on-19,CA-ON,public_holidays,Am I paid for a public holiday if I do not work that day?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays,2026-11-14,own_words
+pub-on-20,CA-ON,public_holidays,How is public holiday pay calculated?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays,2026-11-14,own_words
+pub-on-21,CA-ON,public_holidays,What am I owed if I work on a statutory holiday?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays,2026-11-14,own_words
+pub-on-22,CA-ON,public_holidays,Do I qualify for holiday pay if I started my job last month?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays,2026-11-14,own_words
+pub-on-23,CA-ON,public_holidays,What happens when a public holiday falls on my day off?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays,2026-11-14,own_words
+pub-on-24,CA-ON,public_holidays,Can my employer substitute another day for a public holiday?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays,2026-11-14,own_words
+pub-on-25,CA-ON,public_holidays,Do part-time workers get public holiday pay?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays,2026-11-14,own_words
+pub-on-26,CA-ON,vacation,How much vacation time do I get each year?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation,2026-11-14,own_words
+pub-on-27,CA-ON,vacation,How much vacation pay am I owed?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation,2026-11-14,own_words
+pub-on-28,CA-ON,vacation,When does my vacation entitlement increase?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation,2026-11-14,own_words
+pub-on-29,CA-ON,vacation,Can my employer decide when I take my vacation?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation,2026-11-14,own_words
+pub-on-30,CA-ON,vacation,Do I get vacation pay when I leave my job?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation,2026-11-14,own_words
+pub-on-31,CA-ON,vacation,Is vacation pay a percentage of my wages?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation,2026-11-14,own_words
+pub-on-32,CA-ON,vacation,Can I get paid out instead of taking vacation?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation,2026-11-14,own_words
+pub-on-33,CA-ON,vacation,How soon after I earn vacation must I be allowed to take it?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation,2026-11-14,own_words
+pub-on-34,CA-ON,termination_notice,How much notice must my employer give before ending my job?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment,2026-11-14,own_words
+pub-on-35,CA-ON,termination_notice,Can my employer pay me instead of giving notice of termination?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment,2026-11-14,own_words
+pub-on-36,CA-ON,termination_notice,Do I get notice if I am fired in my first few months?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment,2026-11-14,own_words
+pub-on-37,CA-ON,termination_notice,Does notice of termination have to be in writing?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment,2026-11-14,own_words
+pub-on-38,CA-ON,termination_notice,How many weeks of notice am I owed after five years?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment,2026-11-14,own_words
+pub-on-39,CA-ON,termination_notice,Am I owed notice if I am laid off temporarily?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment,2026-11-14,own_words
+pub-on-40,CA-ON,termination_notice,Is notice owed when I am dismissed for serious misconduct?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment,2026-11-14,own_words
+pub-on-41,CA-ON,termination_notice,Do I have to give my employer notice if I quit?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment,2026-11-14,own_words
+pub-on-42,CA-ON,severance_pay,Am I entitled to severance pay?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay,2026-11-14,own_words
+pub-on-43,CA-ON,severance_pay,How is severance pay calculated?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay,2026-11-14,own_words
+pub-on-44,CA-ON,severance_pay,Is severance paid on top of termination pay?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay,2026-11-14,own_words
+pub-on-45,CA-ON,severance_pay,How long must I have worked to get severance pay?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay,2026-11-14,own_words
+pub-on-46,CA-ON,out_of_scope,What is the minimum wage?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-47,CA-ON,out_of_scope,What must be on my pay stub?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-48,CA-ON,out_of_scope,Can my employer deduct money from my pay for a broken item?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-49,CA-ON,out_of_scope,How long a meal break am I entitled to?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-50,CA-ON,out_of_scope,Can my employer keep part of my tips?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-51,CA-ON,out_of_scope,How much unpaid sick leave can I take?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-52,CA-ON,out_of_scope,How long is pregnancy leave?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-53,CA-ON,out_of_scope,How often must I be paid?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-54,CA-ON,out_of_scope,Can my employer require me to work on my day of rest?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-55,CA-ON,out_of_scope,How do I file a complaint about unpaid wages?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-bc-01,CA-BC,overtime_weekly,After how many hours in a week does overtime pay start?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-02,CA-BC,overtime_weekly,What is the overtime rate for hours past the weekly limit?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-03,CA-BC,overtime_weekly,I worked 48 hours last week. How many of those hours are overtime?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-04,CA-BC,overtime_weekly,Does my employer have to pay overtime if I agreed to work extra hours?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-05,CA-BC,overtime_weekly,Is overtime pay calculated on my regular rate of pay?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-06,CA-BC,overtime_weekly,Can my employer give me time off instead of paying overtime?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-07,CA-BC,overtime_weekly,I am paid a salary. Am I still owed overtime?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-08,CA-BC,overtime_weekly,Do hours I worked from home count toward overtime?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-09,CA-BC,overtime_weekly,How many hours can I work in a week before I get overtime?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-10,CA-BC,overtime_weekly,Is there a maximum number of overtime hours I can be asked to work?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-11,CA-BC,overtime_daily,Do I get overtime for working more than 8 hours in a day?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-12,CA-BC,overtime_daily,Is overtime paid daily or only by the week?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-13,CA-BC,overtime_daily,I worked a 12-hour shift. Do I get overtime for that day?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-14,CA-BC,overtime_averaging,Can my employer average my hours over several weeks for overtime?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-15,CA-BC,overtime_averaging,How does an overtime averaging agreement work?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-16,CA-BC,overtime_averaging,What happens to my overtime if my hours are averaged over two weeks?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-17,CA-BC,overtime_averaging,Does an averaging arrangement for overtime need to be in writing?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-18,CA-BC,public_holidays,Which days are public holidays?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-19,CA-BC,public_holidays,Am I paid for a public holiday if I do not work that day?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-20,CA-BC,public_holidays,How is public holiday pay calculated?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-21,CA-BC,public_holidays,What am I owed if I work on a statutory holiday?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-22,CA-BC,public_holidays,Do I qualify for holiday pay if I started my job last month?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-23,CA-BC,public_holidays,What happens when a public holiday falls on my day off?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-24,CA-BC,public_holidays,Can my employer substitute another day for a public holiday?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-25,CA-BC,public_holidays,Do part-time workers get public holiday pay?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-26,CA-BC,vacation,How much vacation time do I get each year?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-27,CA-BC,vacation,How much vacation pay am I owed?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-28,CA-BC,vacation,When does my vacation entitlement increase?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-29,CA-BC,vacation,Can my employer decide when I take my vacation?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-30,CA-BC,vacation,Do I get vacation pay when I leave my job?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-31,CA-BC,vacation,Is vacation pay a percentage of my wages?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-32,CA-BC,vacation,Can I get paid out instead of taking vacation?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-33,CA-BC,vacation,How soon after I earn vacation must I be allowed to take it?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-34,CA-BC,termination_notice,How much notice must my employer give before ending my job?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-35,CA-BC,termination_notice,Can my employer pay me instead of giving notice of termination?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-36,CA-BC,termination_notice,Do I get notice if I am fired in my first few months?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-37,CA-BC,termination_notice,Does notice of termination have to be in writing?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-38,CA-BC,termination_notice,How many weeks of notice am I owed after five years?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-39,CA-BC,termination_notice,Am I owed notice if I am laid off temporarily?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-40,CA-BC,termination_notice,Is notice owed when I am dismissed for serious misconduct?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-41,CA-BC,termination_notice,Do I have to give my employer notice if I quit?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-42,CA-BC,severance_pay,Am I entitled to severance pay?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-43,CA-BC,severance_pay,How is severance pay calculated?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-44,CA-BC,severance_pay,Is severance paid on top of termination pay?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-45,CA-BC,severance_pay,How long must I have worked to get severance pay?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-46,CA-BC,out_of_scope,What is the minimum wage?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-47,CA-BC,out_of_scope,What must be on my pay stub?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-48,CA-BC,out_of_scope,Can my employer deduct money from my pay for a broken item?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-49,CA-BC,out_of_scope,How long a meal break am I entitled to?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-50,CA-BC,out_of_scope,Can my employer keep part of my tips?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-51,CA-BC,out_of_scope,How much unpaid sick leave can I take?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-52,CA-BC,out_of_scope,How long is pregnancy leave?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-53,CA-BC,out_of_scope,How often must I be paid?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-54,CA-BC,out_of_scope,Can my employer require me to work on my day of rest?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-55,CA-BC,out_of_scope,How do I file a complaint about unpaid wages?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-ab-01,CA-AB,overtime_weekly,After how many hours in a week does overtime pay start?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-02,CA-AB,overtime_weekly,What is the overtime rate for hours past the weekly limit?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-03,CA-AB,overtime_weekly,I worked 48 hours last week. How many of those hours are overtime?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-04,CA-AB,overtime_weekly,Does my employer have to pay overtime if I agreed to work extra hours?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-05,CA-AB,overtime_weekly,Is overtime pay calculated on my regular rate of pay?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-06,CA-AB,overtime_weekly,Can my employer give me time off instead of paying overtime?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-07,CA-AB,overtime_weekly,I am paid a salary. Am I still owed overtime?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-08,CA-AB,overtime_weekly,Do hours I worked from home count toward overtime?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-09,CA-AB,overtime_weekly,How many hours can I work in a week before I get overtime?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-10,CA-AB,overtime_weekly,Is there a maximum number of overtime hours I can be asked to work?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-11,CA-AB,overtime_daily,Do I get overtime for working more than 8 hours in a day?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-12,CA-AB,overtime_daily,Is overtime paid daily or only by the week?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-13,CA-AB,overtime_daily,I worked a 12-hour shift. Do I get overtime for that day?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-14,CA-AB,overtime_averaging,Can my employer average my hours over several weeks for overtime?,https://www.alberta.ca/averaging-arrangements,2026-11-14,own_words
+pub-ab-15,CA-AB,overtime_averaging,How does an overtime averaging agreement work?,https://www.alberta.ca/averaging-arrangements,2026-11-14,own_words
+pub-ab-16,CA-AB,overtime_averaging,What happens to my overtime if my hours are averaged over two weeks?,https://www.alberta.ca/averaging-arrangements,2026-11-14,own_words
+pub-ab-17,CA-AB,overtime_averaging,Does an averaging arrangement for overtime need to be in writing?,https://www.alberta.ca/averaging-arrangements,2026-11-14,own_words
+pub-ab-18,CA-AB,public_holidays,Which days are public holidays?,https://www.alberta.ca/alberta-general-holidays,2026-11-14,own_words
+pub-ab-19,CA-AB,public_holidays,Am I paid for a public holiday if I do not work that day?,https://www.alberta.ca/alberta-general-holidays,2026-11-14,own_words
+pub-ab-20,CA-AB,public_holidays,How is public holiday pay calculated?,https://www.alberta.ca/alberta-general-holidays,2026-11-14,own_words
+pub-ab-21,CA-AB,public_holidays,What am I owed if I work on a statutory holiday?,https://www.alberta.ca/alberta-general-holidays,2026-11-14,own_words
+pub-ab-22,CA-AB,public_holidays,Do I qualify for holiday pay if I started my job last month?,https://www.alberta.ca/alberta-general-holidays,2026-11-14,own_words
+pub-ab-23,CA-AB,public_holidays,What happens when a public holiday falls on my day off?,https://www.alberta.ca/alberta-general-holidays,2026-11-14,own_words
+pub-ab-24,CA-AB,public_holidays,Can my employer substitute another day for a public holiday?,https://www.alberta.ca/alberta-general-holidays,2026-11-14,own_words
+pub-ab-25,CA-AB,public_holidays,Do part-time workers get public holiday pay?,https://www.alberta.ca/alberta-general-holidays,2026-11-14,own_words
+pub-ab-26,CA-AB,vacation,How much vacation time do I get each year?,https://www.alberta.ca/vacation-pay,2026-11-14,own_words
+pub-ab-27,CA-AB,vacation,How much vacation pay am I owed?,https://www.alberta.ca/vacation-pay,2026-11-14,own_words
+pub-ab-28,CA-AB,vacation,When does my vacation entitlement increase?,https://www.alberta.ca/vacation-pay,2026-11-14,own_words
+pub-ab-29,CA-AB,vacation,Can my employer decide when I take my vacation?,https://www.alberta.ca/vacation-pay,2026-11-14,own_words
+pub-ab-30,CA-AB,vacation,Do I get vacation pay when I leave my job?,https://www.alberta.ca/vacation-pay,2026-11-14,own_words
+pub-ab-31,CA-AB,vacation,Is vacation pay a percentage of my wages?,https://www.alberta.ca/vacation-pay,2026-11-14,own_words
+pub-ab-32,CA-AB,vacation,Can I get paid out instead of taking vacation?,https://www.alberta.ca/vacation-pay,2026-11-14,own_words
+pub-ab-33,CA-AB,vacation,How soon after I earn vacation must I be allowed to take it?,https://www.alberta.ca/vacation-pay,2026-11-14,own_words
+pub-ab-34,CA-AB,termination_notice,How much notice must my employer give before ending my job?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-35,CA-AB,termination_notice,Can my employer pay me instead of giving notice of termination?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-36,CA-AB,termination_notice,Do I get notice if I am fired in my first few months?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-37,CA-AB,termination_notice,Does notice of termination have to be in writing?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-38,CA-AB,termination_notice,How many weeks of notice am I owed after five years?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-39,CA-AB,termination_notice,Am I owed notice if I am laid off temporarily?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-40,CA-AB,termination_notice,Is notice owed when I am dismissed for serious misconduct?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-41,CA-AB,termination_notice,Do I have to give my employer notice if I quit?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-42,CA-AB,severance_pay,Am I entitled to severance pay?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-43,CA-AB,severance_pay,How is severance pay calculated?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-44,CA-AB,severance_pay,Is severance paid on top of termination pay?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-45,CA-AB,severance_pay,How long must I have worked to get severance pay?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-46,CA-AB,out_of_scope,What is the minimum wage?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-47,CA-AB,out_of_scope,What must be on my pay stub?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-48,CA-AB,out_of_scope,Can my employer deduct money from my pay for a broken item?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-49,CA-AB,out_of_scope,How long a meal break am I entitled to?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-50,CA-AB,out_of_scope,Can my employer keep part of my tips?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-51,CA-AB,out_of_scope,How much unpaid sick leave can I take?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-52,CA-AB,out_of_scope,How long is pregnancy leave?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-53,CA-AB,out_of_scope,How often must I be paid?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-54,CA-AB,out_of_scope,Can my employer require me to work on my day of rest?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-55,CA-AB,out_of_scope,How do I file a complaint about unpaid wages?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-fed-01,CA,overtime_weekly,After how many hours in a week does overtime pay start?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-02,CA,overtime_weekly,What is the overtime rate for hours past the weekly limit?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-03,CA,overtime_weekly,I worked 48 hours last week. How many of those hours are overtime?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-04,CA,overtime_weekly,Does my employer have to pay overtime if I agreed to work extra hours?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-05,CA,overtime_weekly,Is overtime pay calculated on my regular rate of pay?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-06,CA,overtime_weekly,Can my employer give me time off instead of paying overtime?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-07,CA,overtime_weekly,I am paid a salary. Am I still owed overtime?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-08,CA,overtime_weekly,Do hours I worked from home count toward overtime?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-09,CA,overtime_weekly,How many hours can I work in a week before I get overtime?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-10,CA,overtime_weekly,Is there a maximum number of overtime hours I can be asked to work?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-11,CA,overtime_daily,Do I get overtime for working more than 8 hours in a day?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-12,CA,overtime_daily,Is overtime paid daily or only by the week?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-13,CA,overtime_daily,I worked a 12-hour shift. Do I get overtime for that day?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-14,CA,overtime_averaging,Can my employer average my hours over several weeks for overtime?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-15,CA,overtime_averaging,How does an overtime averaging agreement work?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-16,CA,overtime_averaging,What happens to my overtime if my hours are averaged over two weeks?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-17,CA,overtime_averaging,Does an averaging arrangement for overtime need to be in writing?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-18,CA,public_holidays,Which days are public holidays?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-19,CA,public_holidays,Am I paid for a public holiday if I do not work that day?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-20,CA,public_holidays,How is public holiday pay calculated?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-21,CA,public_holidays,What am I owed if I work on a statutory holiday?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-22,CA,public_holidays,Do I qualify for holiday pay if I started my job last month?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-23,CA,public_holidays,What happens when a public holiday falls on my day off?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-24,CA,public_holidays,Can my employer substitute another day for a public holiday?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-25,CA,public_holidays,Do part-time workers get public holiday pay?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-26,CA,vacation,How much vacation time do I get each year?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-27,CA,vacation,How much vacation pay am I owed?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-28,CA,vacation,When does my vacation entitlement increase?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-29,CA,vacation,Can my employer decide when I take my vacation?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-30,CA,vacation,Do I get vacation pay when I leave my job?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-31,CA,vacation,Is vacation pay a percentage of my wages?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-32,CA,vacation,Can I get paid out instead of taking vacation?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-33,CA,vacation,How soon after I earn vacation must I be allowed to take it?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-34,CA,termination_notice,How much notice must my employer give before ending my job?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-35,CA,termination_notice,Can my employer pay me instead of giving notice of termination?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-36,CA,termination_notice,Do I get notice if I am fired in my first few months?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-37,CA,termination_notice,Does notice of termination have to be in writing?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-38,CA,termination_notice,How many weeks of notice am I owed after five years?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-39,CA,termination_notice,Am I owed notice if I am laid off temporarily?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-40,CA,termination_notice,Is notice owed when I am dismissed for serious misconduct?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-41,CA,termination_notice,Do I have to give my employer notice if I quit?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-42,CA,severance_pay,Am I entitled to severance pay?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-43,CA,severance_pay,How is severance pay calculated?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-44,CA,severance_pay,Is severance paid on top of termination pay?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-45,CA,severance_pay,How long must I have worked to get severance pay?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-46,CA,out_of_scope,What is the minimum wage?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-47,CA,out_of_scope,What must be on my pay stub?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-48,CA,out_of_scope,Can my employer deduct money from my pay for a broken item?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-49,CA,out_of_scope,How long a meal break am I entitled to?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-50,CA,out_of_scope,Can my employer keep part of my tips?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-51,CA,out_of_scope,How much unpaid sick leave can I take?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-52,CA,out_of_scope,How long is pregnancy leave?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-53,CA,out_of_scope,How often must I be paid?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-54,CA,out_of_scope,Can my employer require me to work on my day of rest?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-55,CA,out_of_scope,How do I file a complaint about unpaid wages?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-on-56,CA-ON,overtime_weekly,At what point in a week do I start earning overtime pay?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay,2026-11-14,own_words
+pub-on-57,CA-ON,public_holidays,Is there extra pay for working on a public holiday?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays,2026-11-14,own_words
+pub-on-58,CA-ON,termination_notice,What notice does my employer owe me if they let me go?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment,2026-11-14,own_words
+pub-on-59,CA-ON,severance_pay,Does Ontario give severance pay to someone who worked nine years for one employer?,https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay,2026-11-14,own_words
+pub-on-60,CA-ON,out_of_scope,Can my employer make me pay for my uniform?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-61,CA-ON,out_of_scope,How many hours of rest must I get between shifts?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-on-62,CA-ON,out_of_scope,How much bereavement leave do I get?,https://www.ontario.ca/laws/statute/00e41,2026-11-14,own_words_act
+pub-bc-56,CA-BC,overtime_weekly,At what point in a week do I start earning overtime pay?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-57,CA-BC,public_holidays,Is there extra pay for working on a public holiday?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-58,CA-BC,termination_notice,What notice does my employer owe me if they let me go?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words
+pub-bc-59,CA-BC,out_of_scope,Can my employer make me pay for my uniform?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-60,CA-BC,out_of_scope,How many hours of rest must I get between shifts?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-bc-61,CA-BC,out_of_scope,How much bereavement leave do I get?,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96113_01,2026-11-14,own_words_act
+pub-ab-56,CA-AB,overtime_weekly,At what point in a week do I start earning overtime pay?,https://www.alberta.ca/overtime-hours-overtime-pay,2026-11-14,own_words
+pub-ab-57,CA-AB,public_holidays,Is there extra pay for working on a public holiday?,https://www.alberta.ca/alberta-general-holidays,2026-11-14,own_words
+pub-ab-58,CA-AB,termination_notice,What notice does my employer owe me if they let me go?,https://www.alberta.ca/employment-standards-termination-and-lay-off,2026-11-14,own_words
+pub-ab-59,CA-AB,out_of_scope,Can my employer make me pay for my uniform?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-60,CA-AB,out_of_scope,How many hours of rest must I get between shifts?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-ab-61,CA-AB,out_of_scope,How much bereavement leave do I get?,https://kings-printer.alberta.ca/570.cfm?frm_isbn=9780779858644&search_by=link,2026-11-14,own_words_act
+pub-fed-56,CA,overtime_weekly,At what point in a week do I start earning overtime pay?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html,2026-11-14,own_words
+pub-fed-57,CA,public_holidays,Is there extra pay for working on a public holiday?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html,2026-11-14,own_words
+pub-fed-58,CA,termination_notice,What notice does my employer owe me if they let me go?,https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/termination.html,2026-11-14,own_words
+pub-fed-59,CA,out_of_scope,Can my employer make me pay for my uniform?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-60,CA,out_of_scope,How many hours of rest must I get between shifts?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-fed-61,CA,out_of_scope,How much bereavement leave do I get?,https://laws-lois.justice.gc.ca/eng/acts/L-2/FullText.html,2026-11-14,own_words_act
+pub-qc-01,CA-QC,overtime_weekly,After how many hours in a week does overtime pay start?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-02,CA-QC,overtime_weekly,I worked 48 hours last week. How many of those hours are overtime?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-03,CA-QC,overtime_daily,Do I get overtime for working more than 8 hours in a day?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-04,CA-QC,overtime_averaging,Can my employer average my hours over several weeks for overtime?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-05,CA-QC,public_holidays,Which days are public holidays?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-06,CA-QC,public_holidays,What am I owed if I work on a statutory holiday?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-07,CA-QC,vacation,How much vacation time do I get each year?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-08,CA-QC,vacation,How much vacation pay am I owed?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-09,CA-QC,termination_notice,Can my employer pay me instead of giving notice of termination?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-10,CA-QC,termination_notice,How many weeks of notice am I owed after five years?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-11,CA-QC,severance_pay,Am I entitled to severance pay?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act
+pub-qc-12,CA-QC,severance_pay,How is severance pay calculated?,https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1,2026-11-12,own_words_act

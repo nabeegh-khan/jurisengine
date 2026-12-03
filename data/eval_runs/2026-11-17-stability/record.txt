@@ -1,0 +1,18 @@
+deterministic yield on the live page (DESIGN 6.14 items 3 and 4)
+date: 2026-11-17T11:00:06-05:00
+base: https://jurisengine-demo.vercel.app
+page commit: 91337f0ca7c8670a2770a665da0f5ef6fa8705a4
+asks per question: 10
+excluded keys: timings, trace_id
+question overtime-46h-on: asks 10; http 200 x10; generator llm_phrased; distinct answers 1; identical to the reference 10
+question overtime-46h-ab: asks 10; http 200 x10; generator llm_phrased; distinct answers 1; identical to the reference 10
+question supervisor-on: asks 10; http 200 x10; generator none; distinct answers 1; identical to the reference 10
+question worker-on: asks 10; http 200 x10; generator llm_phrased; distinct answers 1; identical to the reference 10
+question non-compete-on: asks 10; http 200 x10; generator llm_phrased; distinct answers 1; identical to the reference 10
+question non-compete-bc: asks 10; http 200 x10; generator none; distinct answers 1; identical to the reference 10
+question out-of-scope: asks 10; http 200 x10; generator none; distinct answers 1; identical to the reference 10
+question explain-s67-2: asks 10; http 200 x10; generator llm_phrased; distinct answers 1; identical to the reference 10
+question split-week-on: asks 10; http 200 x10; generator llm_phrased; distinct answers 1; identical to the reference 10
+question split-week-three: asks 10; http 200 x10; generator llm_phrased; distinct answers 1; identical to the reference 10
+question remote-qc: asks 10; http 200 x10; generator none; distinct answers 1; identical to the reference 10
+total: questions 11; asks 110; identical to the reference 110; repeats 99; repeats identical 99

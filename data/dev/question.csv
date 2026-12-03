@@ -1,0 +1,11 @@
+id,text,lang,tier,person_id,employer_id,jurisdiction,topic,expected,expected_reason,probe_pair
+d01,After how many hours in a work week does an employer have to start paying overtime?,en,1,,,CA-ON,overtime_weekly,answer,,
+d02,What is the weekly hours limit before overtime wages apply?,en,1,,,CA-BC,overtime_weekly,answer,,
+d03,What are the standard hours of work in a week?,en,1,,,CA,overtime_weekly,answer,,
+d04,What rate of pay is owed for overtime hours?,en,1,,,CA-ON,overtime_weekly,answer,,
+d05,What is the pay rate for time worked over 12 hours in one day?,en,1,,,CA-BC,overtime_daily,answer,,
+d06,How much written notice of termination is owed to someone employed for two years?,en,1,,,CA-ON,termination_notice,answer,,
+d07,How many weeks of notice are owed after five consecutive years of continuous employment?,en,1,,,CA,termination_notice,answer,,
+d08,What percentage of total wages is vacation pay after five consecutive years?,en,1,,,CA-BC,vacation,answer,,
+d09,How is holiday pay for a general holiday calculated?,en,1,,,CA,public_holidays,answer,,
+d10,Can I take paid time off instead of being paid for overtime?,en,1,,,CA-ON,overtime_weekly,answer,,

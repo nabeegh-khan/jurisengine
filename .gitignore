@@ -1,0 +1,16 @@
+.claude/
+.env
+__pycache__/
+.venv/
+data/raw/
+*.egg-info/
+.vercel
+.env*
+# written by `vercel build` into the working tree (DESIGN 5.12 step 3)
+/build/
+/uv.lock
+/.python-version
+# written by the deploy workflow before the build (GET /api/version)
+src/jurisengine/web/deployed_commit.txt
+# local list of terms the repository must never name (tests/test_confidential_terms.py)
+tests/confidential_terms.local.txt

@@ -1,0 +1,137 @@
+name: deploy
+
+# Production deploy of the demo page to the host of D12 (DESIGN 5.12 "Deploy", step 3).
+# Automatic: after the `ci` workflow completes, and only for a successful run started by a push
+# to `main` of this repository whose commit is still the head of `main`. Manual: a named commit
+# (`ref`, a full hash) that has a successful push-triggered `ci` run on `main`; used for rollback.
+# The project is not connected to the repository at the host, so nothing else deploys it.
+
+on:
+  workflow_run:
+    workflows: [ci]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Full 40-character commit hash to deploy; it must have a successful push-triggered ci run on main
+        required: true
+        type: string
+
+permissions: {}
+
+jobs:
+  gate:
+    # No secrets here: this job only decides which commit, if any, is deployed. A manual run is
+    # accepted only when started from main, because it runs the deploy.yml and gate.py of the
+    # branch it was started on. A branch that edits this file can drop the check; only a GitHub
+    # environment limited to main closes that (DESIGN 5.12, step 5).
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    timeout-minutes: 5
+    outputs:
+      sha: ${{ steps.decide.outputs.sha }}
+    steps:
+      # The gate's own script, from the commit this workflow file came from; never the commit
+      # being judged.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: scripts/deploy
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Decide which commit, if any, is deployed (tested in tests/deploy/test_gate.py)
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_EVENT: ${{ github.event.workflow_run.event }}
+          RUN_HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          RUN_HEAD_REPOSITORY: ${{ github.event.workflow_run.head_repository.full_name }}
+          RUN_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          REF: ${{ inputs.ref }}
+          DEPLOY_URL: ${{ vars.DEPLOY_URL }}
+        run: python scripts/deploy/gate.py
+
+  deploy:
+    needs: gate
+    if: needs.gate.outputs.sha != ''
+    runs-on: ubuntu-latest
+    # One deploy at a time; a running deploy is never cancelled, a pending one may be replaced by
+    # a newer one. On this job only, so a run whose gate refuses never enters the group.
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    permissions:
+      contents: read
+    timeout-minutes: 20
+    env:
+      SHA: ${{ needs.gate.outputs.sha }}
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.gate.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install uv, which the host's Python builder requires (run 43540690248 failed without it)
+        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version: "0.13.8"
+          # sha256 of uv-x86_64-unknown-linux-gnu.tar.gz, published with uv 0.13.8 (read 13 Nov 2026)
+          checksum: "5acfd9177cfecf0bf87578f059728215ccc884388988f55f7a65041b57387d91"
+          enable-cache: "false"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "22"
+      - name: Write the commit into the bundle (GET /api/version)
+        run: printf '%s\n' "$SHA" > src/jurisengine/web/deployed_commit.txt
+      - name: Install the pinned host CLI
+        run: npm install --global vercel@65.15.0
+      - name: Pull the production project settings
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: vercel pull --yes --environment=production --token "$VERCEL_TOKEN"
+      - name: Delete every pulled environment file before the build (DESIGN 5.12 Secrets)
+        run: find . -path ./.git -prune -o -type f -name '.env*' -print -exec rm -f -- {} +
+      - name: Build (no token; it reads the pulled settings and installs third-party packages)
+        run: vercel build --prod
+      - name: Scan the project's files in the build output (no Postgres URL with a password, no .env file)
+        run: python scripts/deploy/scan_output.py .vercel/output --project-root .
+      - name: Deploy the prebuilt output to production
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: vercel deploy --prebuilt --prod --token "$VERCEL_TOKEN"
+      - name: Check the public URL serves this commit from yul1
+        env:
+          DEPLOY_URL: ${{ vars.DEPLOY_URL }}
+        run: python scripts/deploy/check_version.py "$DEPLOY_URL" "$SHA" yul1
+      # From the workflow's own commit, like the gate: a rollback deploys an older commit that may
+      # not have this script. Checked out after the deploy, so it is never part of the build.
+      - name: Check out the post-deploy check script from the workflow's own commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: scripts/deploy
+          path: post-deploy-checks
+      - name: Check a route that reads the database answers (DESIGN 5.12 Database check, #142)
+        env:
+          DEPLOY_URL: ${{ vars.DEPLOY_URL }}
+        run: python post-deploy-checks/scripts/deploy/check_database.py "$DEPLOY_URL"
+      - name: Smoke run (DESIGN 5.12 step 4)
+        # Step 4 replaces this placeholder with the HTTP scenes against DEPLOY_URL.
+        run: echo "smoke run not built yet (DESIGN 5.12 step 4)"

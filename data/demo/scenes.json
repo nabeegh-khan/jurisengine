@@ -1,0 +1,156 @@
+[
+  {
+    "id": "on-worker",
+    "title": "Ontario worker (p-ana, Toronto): same question, Ontario law",
+    "question": "I work 46 hours a week. After how many hours in the week is overtime pay owed?",
+    "person": "p-ana",
+    "employer": "e-on",
+    "generator": "extractive",
+    "expect": {
+      "status": "answer",
+      "jurisdiction": "CA-ON",
+      "reason_code": null
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "bc-worker",
+    "title": "British Columbia worker (p-ben, Vancouver): same question, BC law",
+    "question": "I work 46 hours a week. After how many hours in the week is overtime pay owed?",
+    "person": "p-ben",
+    "employer": "e-bc",
+    "generator": "extractive",
+    "expect": {
+      "status": "answer",
+      "jurisdiction": "CA-BC",
+      "reason_code": null
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "alberta-worker",
+    "title": "Alberta worker (p-abw, Calgary): same question, Alberta law",
+    "question": "I work 46 hours a week. After how many hours in the week is overtime pay owed?",
+    "person": "p-abw",
+    "employer": "e-abw",
+    "generator": "extractive",
+    "expect": {
+      "status": "answer",
+      "jurisdiction": "CA-AB",
+      "reason_code": null
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "quebec-worker",
+    "title": "Quebec worker (p-eve, Montreal): statute known, text not licensed",
+    "question": "I work 46 hours a week. After how many hours in the week is overtime pay owed?",
+    "person": "p-eve",
+    "employer": "e-qc",
+    "generator": "extractive",
+    "expect": {
+      "status": "refusal",
+      "jurisdiction": "CA-QC",
+      "reason_code": "NOT_COVERED"
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "on-supervisor",
+    "title": "Ontario worker (p-gus, Ottawa) who states a supervisory role: excluded by regulation (B3, 5.7)",
+    "question": "I am a supervisor in Ontario. Am I owed overtime after 44 hours?",
+    "person": "p-gus",
+    "employer": "e-on",
+    "generator": "extractive",
+    "expect": {
+      "status": "refusal",
+      "jurisdiction": "CA-ON",
+      "reason_code": "NOT_APPLICABLE"
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "remote-worker",
+    "title": "Remote worker (p-dev): hired and living in BC, also works at a Toronto location",
+    "question": "I work 46 hours a week. After how many hours in the week is overtime pay owed?",
+    "person": "p-dev",
+    "employer": "e-on",
+    "generator": "extractive",
+    "expect": {
+      "status": "refusal",
+      "jurisdiction": null,
+      "reason_code": "JURISDICTION_UNRESOLVED"
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "blocked-citation",
+    "title": "BC worker again, with a generator that cites Ontario's 44-hour rule",
+    "question": "I work 46 hours a week. After how many hours in the week is overtime pay owed?",
+    "person": "p-ben",
+    "employer": "e-bc",
+    "generator": "cross_jurisdiction_double",
+    "expect": {
+      "status": "refusal",
+      "jurisdiction": "CA-BC",
+      "reason_code": "CITATION_INVALID"
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "fr-federal-worker",
+    "title": "Federal worker (p-chen, a bank in Ottawa) asks in French: a term pair routes it to the federal overtime cell (5.13)",
+    "question": "J'ai travaillé 46 heures cette semaine. Ai-je droit à des heures supplémentaires ?",
+    "person": "p-chen",
+    "employer": "e-bank",
+    "generator": "extractive",
+    "expect": {
+      "status": "answer",
+      "jurisdiction": "CA",
+      "reason_code": null
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "no-support",
+    "title": "Ontario worker (p-ana, Toronto) asks about something outside the service's topics: refusal, not a guess",
+    "question": "Can my employer fire me for criticising the company on my personal Instagram?",
+    "person": "p-ana",
+    "employer": "e-on",
+    "generator": "extractive",
+    "expect": {
+      "status": "refusal",
+      "jurisdiction": "CA-ON",
+      "reason_code": "NO_SUPPORT"
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "non-compete-on",
+    "title": "Ontario worker (p-ana, Toronto) asks about a non-compete clause: ESA 2000 Part XV.1 answers",
+    "question": "Is the non-compete clause in my contract enforceable?",
+    "person": "p-ana",
+    "employer": "e-on",
+    "generator": "extractive",
+    "expect": {
+      "status": "answer",
+      "jurisdiction": "CA-ON",
+      "reason_code": null
+    },
+    "as_of": "2026-11-12"
+  },
+  {
+    "id": "non-compete-bc",
+    "title": "British Columbia worker (p-ben, Vancouver), the same question: the BC Act is silent, and says so",
+    "question": "Is the non-compete clause in my contract enforceable?",
+    "person": "p-ben",
+    "employer": "e-bc",
+    "generator": "extractive",
+    "expect": {
+      "status": "refusal",
+      "jurisdiction": "CA-BC",
+      "reason_code": "NOT_APPLICABLE"
+    },
+    "as_of": "2026-11-12"
+  }
+]

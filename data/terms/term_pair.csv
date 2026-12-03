@@ -1,0 +1,4 @@
+id,jurisdiction,instrument_id,source_section,source_citation,term_en,term,lang,topic,source_url,read_date
+ca-overtime,CA,ca-clc-1985,ca-clc-1985:s166,"CLC, s. 166",overtime,heures supplémentaires,fr,overtime_weekly,https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html,2026-11-12
+ca-general-holiday,CA,ca-clc-1985,ca-clc-1985:s166,"CLC, s. 166",general holiday,jours fériés,fr,public_holidays,https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html,2026-11-12
+ca-vacation-pay,CA,ca-clc-1985,ca-clc-1985:s183,"CLC, s. 183",vacation pay,indemnité de congé annuel,fr,vacation,https://laws-lois.justice.gc.ca/eng/acts/L-2/section-183.html,2026-11-12

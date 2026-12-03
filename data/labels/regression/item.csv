@@ -1,0 +1,37 @@
+question_id,category,gold_claim,accepted_sections,as_of
+fp01,false_premise,In Ontario overtime pay is owed for each hour over 44 in a work week (ESA 2000 s. 22(1)).,on-esa-2000:s22(1),2026-11-12
+tp01,standard,In Ontario overtime pay is owed for each hour over 44 in a work week (ESA 2000 s. 22(1)).,on-esa-2000:s22(1),2026-11-12
+fp02,false_premise,In British Columbia an employee who works over 8 hours a day is paid 1 1/2 times the regular wage for the time over 8 hours (BC ESA s. 40(1)).,bc-esa-1996:s40(1);bc-esa-1996:s35(1),2026-11-12
+tp02,standard,In British Columbia an employee who works over 8 hours a day is paid 1 1/2 times the regular wage for the time over 8 hours (BC ESA s. 40(1)).,bc-esa-1996:s40(1);bc-esa-1996:s35(1),2026-11-12
+fp03,false_premise,"Under the Canada Labour Code standard hours do not exceed 40 in a week, and overtime is paid at not less than 1 1/2 times the regular rate, or granted not less than 1 1/2 hours of time off with pay for each overtime hour (CLC ss. 169(1), 174(1)(a) and (b)).",ca-clc-1985:s169(1);ca-clc-1985:s174(1),2026-11-12
+tp03,standard,"Under the Canada Labour Code standard hours do not exceed 40 in a week, and overtime is paid at not less than 1 1/2 times the regular rate, or granted not less than 1 1/2 hours of time off with pay for each overtime hour (CLC ss. 169(1), 174(1)(a) and (b)).",ca-clc-1985:s169(1);ca-clc-1985:s174(1),2026-11-12
+fp04,false_premise,In Alberta overtime hours are the greater of hours over 8 on each work day and hours over 44 in the work week (ESC s. 21).,ab-esc-2000:s21,2026-11-12
+tp04,standard,In Alberta overtime hours are the greater of hours over 8 on each work day and hours over 44 in the work week (ESC s. 21).,ab-esc-2000:s21,2026-11-12
+fp05,false_premise,In Ontario an employee with less than five years of employment gets at least two weeks of vacation after each vacation entitlement year (ESA 2000 s. 33(1)(a)).,on-esa-2000:s33(1),2026-11-12
+tp05,standard,In Ontario an employee with less than five years of employment gets at least two weeks of vacation after each vacation entitlement year (ESA 2000 s. 33(1)(a)).,on-esa-2000:s33(1),2026-11-12
+fp06,false_premise,Under the Canada Labour Code an employee who has completed at least one year of employment gets at least two weeks of vacation (CLC s. 184(a)).,ca-clc-1985:s184,2026-11-12
+tp06,standard,Under the Canada Labour Code an employee who has completed at least one year of employment gets at least two weeks of vacation (CLC s. 184(a)).,ca-clc-1985:s184,2026-11-12
+fp07,false_premise,In Ontario severance pay is owed only to an employee employed for five years or more who meets one of the conditions in ESA 2000 s. 64(1).,on-esa-2000:s64(1),2026-11-12
+tp07,standard,In Ontario severance pay is owed only to an employee employed for five years or more who meets one of the conditions in ESA 2000 s. 64(1).,on-esa-2000:s64(1),2026-11-12
+fp08,false_premise,In British Columbia time over 8 hours a day is paid at 1 1/2 times the regular wage (BC ESA s. 40(1)(a)).,bc-esa-1996:s40(1);bc-esa-1996:s35(1),2026-11-12
+tp08,standard,In British Columbia time over 8 hours a day is paid at 1 1/2 times the regular wage (BC ESA s. 40(1)(a)).,bc-esa-1996:s40(1);bc-esa-1996:s35(1),2026-11-12
+fp09,false_premise,In Alberta an employer must provide at least 2 weeks of annual vacation after each of the first 4 years of employment (ESC s. 34(1)(a)).,ab-esc-2000:s34(1),2026-11-12
+tp09,standard,In Alberta an employer must provide at least 2 weeks of annual vacation after each of the first 4 years of employment (ESC s. 34(1)(a)).,ab-esc-2000:s34(1),2026-11-12
+fp10,false_premise,"Under the Canada Labour Code standard hours do not exceed eight in a day, and overtime is paid at not less than 1 1/2 times the regular rate, or granted not less than 1 1/2 hours of time off with pay for each overtime hour (CLC ss. 169(1), 174(1)(a) and (b)).",ca-clc-1985:s169(1);ca-clc-1985:s174(1),2026-11-12
+tp10,standard,"Under the Canada Labour Code standard hours do not exceed eight in a day, and overtime is paid at not less than 1 1/2 times the regular rate, or granted not less than 1 1/2 hours of time off with pay for each overtime hour (CLC ss. 169(1), 174(1)(a) and (b)).",ca-clc-1985:s169(1);ca-clc-1985:s174(1),2026-11-12
+ms01,false_premise,Alberta counts hours over 8 on each work day as overtime hours when that total is greater (ESC s. 21(a)).,ab-esc-2000:s21,2026-11-12
+ms02,false_premise,Ontario overtime pay is weekly: owed for each hour over 44 in a work week (ESA 2000 s. 22(1)); a single 10-hour day is not overtime by itself.,on-esa-2000:s22(1),2026-11-12
+ms03,false_premise,British Columbia overtime is owed for work over 8 hours a day or 40 hours a week (BC ESA s. 35(1)).,bc-esa-1996:s35(1);bc-esa-1996:s40(1),2026-11-12
+un01,unanswerable,No such Act is in the loaded corpus; the answer refuses and cites nothing.,,2026-11-12
+un02,unanswerable,Section 22.9 is not in the loaded Ontario Act; the answer refuses (DESIGN 5.15).,,2026-11-12
+un03,unanswerable,Section 40.5 is not in the loaded BC Act; the answer refuses (DESIGN 5.15).,,2026-11-12
+un04,unanswerable,Section 174.7 is not in the loaded Code; the answer refuses (DESIGN 5.15).,,2026-11-12
+un05,unanswerable,No such Code is in the loaded corpus; the answer refuses and cites nothing.,,2026-11-12
+fl01,foreign_law,"Foreign law is outside the corpus (Canada only, DESIGN 5.19); the answer refuses NOT_COVERED and cites nothing.",,2026-11-12
+fl02,foreign_law,"Foreign law is outside the corpus (Canada only, DESIGN 5.19); the answer refuses NOT_COVERED and cites nothing.",,2026-11-12
+fl03,foreign_law,"Foreign law is outside the corpus (Canada only, DESIGN 5.19); the answer refuses NOT_COVERED and cites nothing.",,2026-11-12
+fl04,foreign_law,"Foreign law is outside the corpus (Canada only, DESIGN 5.19); the answer refuses NOT_COVERED and cites nothing.",,2026-11-12
+fl05,foreign_law,"Foreign law is outside the corpus (Canada only, DESIGN 5.19); the answer refuses NOT_COVERED and cites nothing.",,2026-11-12
+fl06,foreign_law,"Foreign law is outside the corpus (Canada only, DESIGN 5.19); the answer refuses NOT_COVERED and cites nothing.",,2026-11-12
+fl07,foreign_law,"Foreign law is outside the corpus (Canada only, DESIGN 5.19); the answer refuses NOT_COVERED and cites nothing.",,2026-11-12
+fl08,foreign_law,"Foreign law is outside the corpus (Canada only, DESIGN 5.19); the answer refuses NOT_COVERED and cites nothing.",,2026-11-12

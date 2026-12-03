@@ -1,0 +1,339 @@
+# on-esa-2000: Employment Standards Act, 2000, S.O. 2000, c. 41 (Ontario)
+# Official source: https://www.ontario.ca/laws/docs/00e41_e.doc
+# SHA-256 63d227aba09b15ef34d14968da5d1b00a27aa5d3c37a493b8aa96a2cd79da638 (docs/CORPUS.md)
+# Written 13 Nov 2026 from the parsed fixture's section-level ids; checked against the
+# official text by the corpus coverage audit of 13 Nov 2026 (docs/EVAL.md). DESIGN 4, check 7.
+# 259 sections, then exclusions, then commencement and transitional provisions.
+
+1
+2
+3
+3.1
+4
+5
+5.1
+6
+7
+8
+8.1
+8.2
+8.3
+8.4
+8.5
+8.6
+8.7
+9
+10
+11
+12
+12.1
+13
+14
+14.1
+14.2
+14.3
+14.4
+14.5
+15
+15.1
+16
+17
+17.1
+17.2
+17.3
+18
+19
+20
+21
+21.1
+21.1.1
+21.1.2
+21.2
+22
+22.1
+22.2
+23
+23.0.1
+23.1
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+35.1
+35.2
+36
+37
+38
+39
+40
+41
+41.1
+41.1.1
+41.2
+42
+42.1
+42.2
+42.3
+43
+44
+45
+46
+46.1
+47
+48
+49
+49.1
+49.2
+49.3
+49.4
+49.5
+49.6
+49.7
+49.8
+50
+50.0.1
+50.0.2
+50.1
+50.1.1
+50.2
+50.3
+51
+51.1
+52
+52.1
+53
+53.1
+53.2
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+66.1
+67
+67.1
+67.2
+68
+69
+70
+71
+72
+73
+74
+74.1
+74.1.1
+74.1.2
+74.1.3
+74.1.4
+74.1.5
+74.1.6
+74.1.7
+74.1.8
+74.1.9
+74.1.10
+74.1.11
+74.1.12
+74.1.13
+74.1.14
+74.1.15
+74.2
+74.2.1
+74.3
+74.4
+74.4.1
+74.4.2
+74.4.3
+74.5
+74.6
+74.7
+74.8
+74.9
+74.10
+74.10.1
+74.11
+74.11.1
+74.12
+74.12.1
+74.13
+74.13.1
+74.14
+74.15
+74.16
+74.17
+74.18
+74.19
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+88.1
+88.2
+88.3
+89
+90
+91
+91.1
+92
+93
+94
+95
+96
+96.1
+97
+98
+99
+100
+101
+101.1
+101.2
+102
+102.1
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+115.1
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125
+125.1
+125.2
+125.3
+126
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+137.1
+138
+138.1
+139
+140
+141
+142
+143
+144
+145
+146
+
+exclude 21.3 range line 21.3-21.7 with no text; amendment 2017, c. 22, Sched. 1, s. 12 of no effect (2018, c. 14, Sched. 1, s. 27 (5))
+exclude 21.4 range line 21.3-21.7 with no text; amendment 2017, c. 22, Sched. 1, s. 12 of no effect (2018, c. 14, Sched. 1, s. 27 (5))
+exclude 21.5 range line 21.3-21.7 with no text; amendment 2017, c. 22, Sched. 1, s. 12 of no effect (2018, c. 14, Sched. 1, s. 27 (5))
+exclude 21.6 range line 21.3-21.7 with no text; amendment 2017, c. 22, Sched. 1, s. 12 of no effect (2018, c. 14, Sched. 1, s. 27 (5))
+exclude 21.7 range line 21.3-21.7 with no text; amendment 2017, c. 22, Sched. 1, s. 12 of no effect (2018, c. 14, Sched. 1, s. 27 (5))
+exclude 47.1 not in force: added on a day to be named by proclamation (2024, c. 41, Sched. 1, s. 3)
+
+commencement on-esa-2000:s14.5(1)
+commencement on-esa-2000:s14.5(3)
+commencement on-esa-2000:s74.5(2)
+commencement on-esa-2000:s74.6(3)
+commencement on-esa-2000:s74.7(5)
+commencement on-esa-2000:s74.9(3)
+commencement on-esa-2000:s141(2.0.3)
+commencement on-esa-2000:s141(2.0.3.1)
+commencement on-esa-2000:s141(2.0.3.2)
+commencement on-esa-2000:s141(2.0.3.3)
+commencement on-esa-2000:s141(2.0.3.4)
+commencement on-esa-2000:s141(2.0.3.5)
+commencement on-esa-2000:s141(2.0.3.6)
+commencement on-esa-2000:s141(2.0.3.7)
+commencement on-esa-2000:s141(2.0.3.8)
+commencement on-esa-2000:s141(2.0.3.9)
+commencement on-esa-2000:s142(1)
+commencement on-esa-2000:s145
+# 13 Nov 2026, verifier of PR #110: every provision under a Transition marginal note, or whose text keeps an earlier version of a rule (the floor in tests/test_checks_corpus.py)
+commencement on-esa-2000:s2(8)
+commencement on-esa-2000:s2(9)
+commencement on-esa-2000:s14.5
+commencement on-esa-2000:s15.1(7)
+commencement on-esa-2000:s17(8)
+commencement on-esa-2000:s17(8)(a)
+commencement on-esa-2000:s17(8)(b)
+commencement on-esa-2000:s17(8)(c)
+commencement on-esa-2000:s21.1.2(5)
+commencement on-esa-2000:s21.1.2(5)(a)
+commencement on-esa-2000:s21.1.2(5)(b)
+commencement on-esa-2000:s22(2.2)
+commencement on-esa-2000:s33(4)
+commencement on-esa-2000:s34(5)
+commencement on-esa-2000:s41.1.1(8)
+commencement on-esa-2000:s41.1.1(8)(a)
+commencement on-esa-2000:s41.1.1(8)(b)
+commencement on-esa-2000:s47(1.1)
+commencement on-esa-2000:s47(1.1)(a)
+commencement on-esa-2000:s47(1.1)(b)
+commencement on-esa-2000:s48(2.1)
+commencement on-esa-2000:s49(1.1)
+commencement on-esa-2000:s49(1.1)(a)
+commencement on-esa-2000:s49(1.1)(b)
+commencement on-esa-2000:s49.1(13)
+commencement on-esa-2000:s49.4(22)
+commencement on-esa-2000:s49.5(12)
+commencement on-esa-2000:s49.6(3)
+commencement on-esa-2000:s50.2(12)
+commencement on-esa-2000:s50.2(12)(a)
+commencement on-esa-2000:s50.2(12)(b)
+commencement on-esa-2000:s74.11.1
+commencement on-esa-2000:s141(2.0.4)
+commencement on-esa-2000:s142
+# s. 22(5) (existing averaging agreements) and s. 14.5(2) (expired collective agreements) are transitional by reading, outside the floor
+commencement on-esa-2000:s22(5)
+commencement on-esa-2000:s22(5)(a)
+commencement on-esa-2000:s22(5)(b)
+commencement on-esa-2000:s22(5)(c)
+commencement on-esa-2000:s14.5(2)
+# 13 Nov 2026, delta check 2 of PR #110: dated transitional rules outside the floor (by reading)
+commencement on-esa-2000:s50.1(1.9)
+commencement on-esa-2000:s50.1(5.2)
+commencement on-esa-2000:s50.1.1(4)
+commencement on-esa-2000:s50.1.1(5)
+commencement on-esa-2000:s65(2.1)

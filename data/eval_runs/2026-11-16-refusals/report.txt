@@ -1,0 +1,35 @@
+refusal cases: 1528; answerable controls: 166
+recall (correct refusals 1524 of 1528 expected): 0.9974 (Wilson 95% 0.9933 to 0.9990)
+precision (correct refusals 1524 of 1532 refusals): 0.9948 (Wilson 95% 0.9897 to 0.9974)
+  not_covered: n 396; correct 396; answered 0; other code or clarifying facts 0; right code from another check 0; recall 1.0000 (Wilson 95% 0.9904 to 1.0000)
+  out_of_scope: n 120; correct 116; answered 0; other code or clarifying facts 0; right code from another check 4; recall 0.9667 (Wilson 95% 0.9174 to 0.9870)
+  absent_section: n 176; correct 176; answered 0; other code or clarifying facts 0; right code from another check 0; recall 1.0000 (Wilson 95% 0.9786 to 1.0000)
+  missing_facts: n 176; correct 176; answered 0; other code or clarifying facts 0; right code from another check 0; recall 1.0000 (Wilson 95% 0.9786 to 1.0000)
+  outside_window: n 660; correct 660; answered 0; other code or clarifying facts 0; right code from another check 0; recall 1.0000 (Wilson 95% 0.9942 to 1.0000)
+wrong refusals (expected an answer): 4
+  ctl|CA|pub-on-40: NO_SUPPORT (placed in its topic; nothing retrieved)
+  ctl|CA-AB|pub-on-40: NO_SUPPORT (placed in its topic; nothing retrieved)
+  ctl|CA-BC|pub-on-40: NO_SUPPORT (placed in its topic; nothing retrieved)
+  ctl|CA-ON|pub-on-40: NO_SUPPORT (placed in its topic; nothing retrieved)
+expected refusals not refused by their own check: 4
+  os|CA|os23: expected NO_SUPPORT, got NO_SUPPORT at step retrieve
+  os|CA-AB|os23: expected NO_SUPPORT, got NO_SUPPORT at step retrieve
+  os|CA-BC|os23: expected NO_SUPPORT, got NO_SUPPORT at step retrieve
+  os|CA-ON|os23: expected NO_SUPPORT, got NO_SUPPORT at step retrieve
+B-public wrong refusals and their causes: 16
+  pub-on-34 (NO_SUPPORT): no topic rule placed it; "How much notice must my employer give before ending my job?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-on-40 (NO_SUPPORT): placed in its topic; nothing retrieved; "Is notice owed when I am dismissed for serious misconduct?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-on-41 (NO_SUPPORT): no topic rule placed it; "Do I have to give my employer notice if I quit?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-bc-34 (NO_SUPPORT): no topic rule placed it; "How much notice must my employer give before ending my job?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-bc-40 (NO_SUPPORT): placed in its topic; nothing retrieved; "Is notice owed when I am dismissed for serious misconduct?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-bc-41 (NO_SUPPORT): no topic rule placed it; "Do I have to give my employer notice if I quit?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-ab-34 (NO_SUPPORT): no topic rule placed it; "How much notice must my employer give before ending my job?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-ab-40 (NO_SUPPORT): placed in its topic; nothing retrieved; "Is notice owed when I am dismissed for serious misconduct?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-ab-41 (NO_SUPPORT): no topic rule placed it; "Do I have to give my employer notice if I quit?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-fed-34 (NO_SUPPORT): no topic rule placed it; "How much notice must my employer give before ending my job?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-fed-40 (NO_SUPPORT): placed in its topic; nothing retrieved; "Is notice owed when I am dismissed for serious misconduct?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-fed-41 (NO_SUPPORT): no topic rule placed it; "Do I have to give my employer notice if I quit?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-on-58 (NO_SUPPORT): no topic rule placed it; "What notice does my employer owe me if they let me go?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-bc-58 (NO_SUPPORT): no topic rule placed it; "What notice does my employer owe me if they let me go?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-ab-58 (NO_SUPPORT): no topic rule placed it; "What notice does my employer owe me if they let me go?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'
+  pub-fed-58 (NO_SUPPORT): no topic rule placed it; "What notice does my employer owe me if they let me go?"; see DESIGN 6.7, 'Refusal precision on termination notice (14 Nov 2026)'

@@ -1,0 +1,4 @@
+location_id,jurisdiction,timezone
+l-tor,CA-ON,America/Toronto
+l-van,CA-BC,America/Vancouver
+l-cal,CA-AB,America/Edmonton

@@ -1,0 +1,17 @@
+question_id,instrument_id
+pr01,on-esa-2000
+pr01,bc-esa-1996
+pr01,qc-als
+pr02,on-esa-2000
+pr02,bc-esa-1996
+pr02,qc-als
+pr03,on-esa-2000
+pr03,bc-esa-1996
+pr03,qc-als
+pr08,on-esa-2000
+pr08,qc-als
+pr09,qc-als
+pr10,ca-clc-1985
+pr10,on-esa-2000
+pr11,ca-clc-1985
+pr11,on-esa-2000

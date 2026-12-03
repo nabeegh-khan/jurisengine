@@ -1,0 +1,37 @@
+@instrument test-act
+@jurisdiction CA-ON
+@title Sample Working Hours Act (fictional test fixture)
+@short_cite SWHA
+@kind statute
+@consolidation_date 2026-01-01
+@in_force_from 2020-01-01
+@source_url https://example.org/sample-act
+@licence test fixture, no licence needed
+@read_date 2026-11-12
+@read_method hand-written fixture
+@scope_rule work_location
+@scope_citation SWHA, s. 1
+@scope_url https://example.org/sample-act#s1
+# PART I HOURS
+1 A section with no subsections.
+2 (1) An employer shall pay overtime after the threshold
+    in subsection (2), subject to clause (3) (b).
+(1.1) An inserted subsection.
+(2) The threshold is set out in the regulations,
+(a) for weekly work; and
+(b) for daily work, being,
+(i) the first period, or
+(ii) the second period.
+2.1 An inserted section.
+# PART II CLAUSES PAST H
+3 (1) Clauses run through,
+(a) clause a;
+(b) clause b;
+(c) clause c;
+(d) clause d;
+(e) clause e;
+(f) clause f;
+(g) clause g;
+(h) clause aitch;
+(i) clause eye, not a subclause;
+(j) clause jay.
